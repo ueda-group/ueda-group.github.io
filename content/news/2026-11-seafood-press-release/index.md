@@ -1,7 +1,7 @@
 ---
 title: "Press Release: UOsaka Launches the SEAFOOD Quantum–HPC Platform"
 date: 2026-11-09
-lastmod: 2026-11-27
+lastmod: 2026-11-29
 authors:
   - hiroshi-ueda
 summary: "The University of Osaka has announced SEAFOOD, a new platform integrating the OCTOPUS supercomputer with superconducting quantum computers operated by QIQB."
@@ -27,10 +27,11 @@ In fiscal year 2027, the D3 Center and QIQB plan to provide trial access to SEAF
 
 ### Institutional and Related Announcements
 
-- [Center for Quantum Information and Quantum Biology (QIQB), The University of Osaka](https://qiqb.osaka-u.ac.jp/newstopics/pr20261109)
+- [Center for Quantum Information and Quantum Biology (QIQB), The University of Osaka — Japanese](https://qiqb.osaka-u.ac.jp/newstopics/pr20261109)
+- [Center for Quantum Information and Quantum Biology (QIQB), The University of Osaka — English](https://qiqb.osaka-u.ac.jp/en/newstopics/pr20261109)
 - [D3 Center, The University of Osaka](https://www.d3c.osaka-u.ac.jp/2026/11/public-20281109/)
-- [D3 Center High Performance Computing System — Japanese](https://www.hpc.cmc.osaka-u.ac.jp/news/20261109/)
-- [D3 Center High Performance Computing System — English](https://www.hpc.cmc.osaka-u.ac.jp/en/news/20261109/)
+- [D3 Center High Performance Computing System — Japanese](https://www.hpc.cmc.osaka-u.ac.jp/news/20261119/)
+- [D3 Center High Performance Computing System — English](https://www.hpc.cmc.osaka-u.ac.jp/en/news/20261119/)
 - [Date Laboratory, D3 Center, The University of Osaka](https://www.ais.d3c.osaka-u.ac.jp/20261109-hpcqc-int-pressrelease/)
 - [Quantum Software Research Hub (QSRH)](https://qsrh.jp/news/%E3%80%90%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E3%80%91%EF%BC%BC%E3%82%B9%E3%83%91%E3%82%B3%E3%83%B3x%E9%87%8F%E5%AD%90%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC/)
 - [Q-Portal, RIKEN](https://q-portal.riken.jp/topics?lang=ja)
@@ -71,4 +72,4 @@ In fiscal year 2027, the D3 Center and QIQB plan to provide trial access to SEAF
 - [qputer.com — curated quantum-computing news](https://www.qputer.com/)
 - [AISeng Tech — Quantum Brief, November 11, 2026](https://aisengtech.com/quantum-brief-2026-11-11/)
 
-Coverage checked through November 27, 2026. Near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
+Coverage checked through November 29, 2026. Near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
