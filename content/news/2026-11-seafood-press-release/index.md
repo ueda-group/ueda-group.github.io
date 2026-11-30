@@ -1,7 +1,7 @@
 ---
 title: "Press Release: UOsaka Launches the SEAFOOD Quantum–HPC Platform"
 date: 2026-11-09
-lastmod: 2026-11-29
+lastmod: 2026-11-30
 authors:
   - hiroshi-ueda
 summary: "The University of Osaka has announced SEAFOOD, a new platform integrating the OCTOPUS supercomputer with superconducting quantum computers operated by QIQB."
@@ -21,7 +21,9 @@ The platform enables quantum and classical computations to be integrated within 
 
 SEAFOOD was developed based on collaborative research led by Susumu Date at the D3 Center and Hiroshi Ueda at QIQB, together with their colleagues. As a proof of concept, the team implemented a quantum-selected configuration interaction (QSCI) workflow combining quantum sampling with large-scale classical computation. In the reported demonstration, a four-hydrogen quantum-chemistry calculation was executed as an integrated workflow between OCTOPUS and QIQB's Urchin quantum computer, reproducing the corresponding classical reference result.
 
-In fiscal year 2027, the D3 Center and QIQB plan to provide trial access to SEAFOOD for up to approximately 10 research teams within The University of Osaka through the D3 Center's proposal-based use program and joint research with QIQB.
+The November 9 press release outlines plans to provide trial access to SEAFOOD in fiscal year 2027 for up to approximately 10 research teams within The University of Osaka through the D3 Center's proposal-based use program and joint research with QIQB.
+
+The published FY2027 call includes a **QIQB Collaborative Research Special Program**, with applications due on **December 4, 2026**. The program plans to select one to five projects using OCTOPUS together with either Anemone (64 qubits) or Urchin (144 qubits), subject to QIQB's access review. The allocation period is April 1, 2027 to March 31, 2028. See the [D3 Center's FY2027 application guidelines](https://www.hpc.cmc.osaka-u.ac.jp/service/intro/research_proposal_based_use/) for eligibility and application details.
 
 [Read the full press release on the QIQB website](https://qiqb.osaka-u.ac.jp/newstopics/pr20261109)
 
@@ -72,4 +74,4 @@ In fiscal year 2027, the D3 Center and QIQB plan to provide trial access to SEAF
 - [qputer.com — curated quantum-computing news](https://www.qputer.com/)
 - [AISeng Tech — Quantum Brief, November 11, 2026](https://aisengtech.com/quantum-brief-2026-11-11/)
 
-Coverage checked through November 29, 2026. Near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
+Coverage checked through November 30, 2026. Near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
