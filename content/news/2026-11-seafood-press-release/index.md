@@ -1,7 +1,7 @@
 ---
 title: "Press Release: UOsaka Launches the SEAFOOD Quantum–HPC Platform"
 date: 2026-11-09
-lastmod: 2026-11-30
+lastmod: 2026-12-01
 authors:
   - hiroshi-ueda
 summary: "The University of Osaka has announced SEAFOOD, a new platform integrating the OCTOPUS supercomputer with superconducting quantum computers operated by QIQB."
@@ -74,4 +74,4 @@ The published FY2027 call includes a **QIQB Collaborative Research Special Progr
 - [qputer.com — curated quantum-computing news](https://www.qputer.com/)
 - [AISeng Tech — Quantum Brief, November 11, 2026](https://aisengtech.com/quantum-brief-2026-11-11/)
 
-Coverage checked through November 30, 2026. Near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
+Coverage checked through December 1, 2026. Near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
