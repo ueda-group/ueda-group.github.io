@@ -21,7 +21,7 @@ sections:
         **please contact the QIQB Planning Office first** using the official
         inquiry form.
 
-        [**QIQB Inquiry Form**](https://forms.office.com/r/rhQr2v7Vsq)
+        [**QIQB Inquiry Form**](https://forms.cloud.microsoft/pages/responsepage.aspx?id=4I7Qo5BbM0-dFJYCO7eKYte6tV6N3VNGjFocr5igeYhUNjFKODlGNzRQN01TS09JMDg5NVdKQUI0VyQlQCN0PWcu&route=shorturl)
 
         Please specify the Ueda Group in your inquiry. See [Join Us](/join-us/)
         for further details. For initial hosting inquiries, please use the form

@@ -20,7 +20,7 @@ sections:
         researchers, should submit their initial inquiry through the official
         QIQB inquiry form rather than contacting group members directly.
 
-        [**QIQB Inquiry Form**](https://forms.office.com/r/rhQr2v7Vsq)
+        [**QIQB Inquiry Form**](https://forms.cloud.microsoft/pages/responsepage.aspx?id=4I7Qo5BbM0-dFJYCO7eKYte6tV6N3VNGjFocr5igeYhUNjFKODlGNzRQN01TS09JMDg5NVdKQUI0VyQlQCN0PWcu&route=shorturl)
 
         Please specify the Ueda Group in your inquiry and include your current
         affiliation, academic or research background, research interests,
