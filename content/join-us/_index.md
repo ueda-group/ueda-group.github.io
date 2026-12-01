@@ -20,6 +20,10 @@ sections:
         researchers, should submit their initial inquiry through the official
         QIQB inquiry form rather than contacting group members directly.
 
+        We are unable to respond directly to inquiries concerning individual cases. If you have any questions, please submit your inquiry using the link below.
+
+        個別案件に関するお問い合わせには、こちらではお答えいたしかねます。ご質問のある方は、以下のリンクよりお問い合わせください
+
         [**QIQB Inquiry Form**](https://forms.cloud.microsoft/pages/responsepage.aspx?id=4I7Qo5BbM0-dFJYCO7eKYte6tV6N3VNGjFocr5igeYhUNjFKODlGNzRQN01TS09JMDg5NVdKQUI0VyQlQCN0PWcu&route=shorturl)
 
         Please specify the Ueda Group in your inquiry and include your current
