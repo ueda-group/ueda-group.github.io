@@ -6,6 +6,39 @@ type: landing
 sections:
 
   # =========================================================
+  # INQUIRIES AND HOSTING PROCEDURES
+  # =========================================================
+  - block: markdown
+    content:
+      title: Joining or Visiting the Group
+
+      text: |-
+        **Please contact the QIQB Planning Office first.**
+
+        Prospective students, interns, visiting researchers, and researchers
+        interested in joining the Ueda Group, including prospective postdoctoral
+        researchers, should submit their initial inquiry through the official
+        QIQB inquiry form rather than contacting group members directly.
+
+        [**QIQB Inquiry Form**](https://forms.office.com/r/rhQr2v7Vsq)
+
+        Please specify the Ueda Group in your inquiry and include your current
+        affiliation, academic or research background, research interests,
+        purpose of the visit or application, and proposed dates, if applicable.
+
+        Hosting and supervision capacity are limited. Each request is considered
+        based on research fit, availability, funding where applicable, and the
+        relevant university procedures. Submission of an inquiry does not
+        guarantee acceptance.
+
+        Please avoid sending duplicate inquiries directly to group members.
+        For advertised positions, follow the application instructions in the
+        relevant job announcement.
+
+    design:
+      columns: '1'
+
+  # =========================================================
   # OVERVIEW
   # =========================================================
   - block: markdown
@@ -167,10 +200,10 @@ sections:
   # =========================================================
   - block: markdown
     content:
-      title: Who Should Contact Us?
+      title: Research Interests and Background
 
       text: |-
-        We encourage contact from researchers and students interested in:
+        Relevant research interests include:
 
         - Tensor networks
         - Quantum many-body physics
