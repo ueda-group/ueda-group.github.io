@@ -1,7 +1,7 @@
 ---
 title: "Press Release: UOsaka Launches the SEAFOOD Quantum–HPC Platform"
 date: 2026-11-09
-lastmod: 2026-12-01
+lastmod: 2026-12-02
 authors:
   - hiroshi-ueda
 summary: "The University of Osaka has announced SEAFOOD, a new platform integrating the OCTOPUS supercomputer with superconducting quantum computers operated by QIQB."
@@ -23,7 +23,7 @@ SEAFOOD was developed based on collaborative research led by Susumu Date at the 
 
 The November 9 press release outlines plans to provide trial access to SEAFOOD in fiscal year 2027 for up to approximately 10 research teams within The University of Osaka through the D3 Center's proposal-based use program and joint research with QIQB.
 
-The published FY2027 call includes a **QIQB Collaborative Research Special Program**, with applications due on **December 4, 2026**. The program plans to select one to five projects using OCTOPUS together with either Anemone (64 qubits) or Urchin (144 qubits), subject to QIQB's access review. The allocation period is April 1, 2027 to March 31, 2028. See the [D3 Center's FY2027 application guidelines](https://www.hpc.cmc.osaka-u.ac.jp/service/intro/research_proposal_based_use/) for eligibility and application details.
+The published FY2027 call includes a **Special Project for Joint Research with QIQB**, with applications due on **December 4, 2026 (must arrive by this date)**. The program plans to select one to five projects combining OCTOPUS with either Anemone (64 qubits) or Urchin (144 qubits). Project leaders must be full-time faculty or staff members, or students, at The University of Osaka. External collaborators may participate, but quantum computer access is restricted to university members and is subject to QIQB's access review. Results are expected in mid-February 2027, and the allocation period is April 1, 2027 to March 31, 2028. See the D3 Center's FY2027 application guidelines ([English](https://www.hpc.cmc.osaka-u.ac.jp/en/service/intro/research_proposal_based_use/) | [Japanese](https://www.hpc.cmc.osaka-u.ac.jp/service/intro/research_proposal_based_use/)) for eligibility and application details.
 
 [Read the full press release on the QIQB website](https://qiqb.osaka-u.ac.jp/newstopics/pr20261109)
 
@@ -74,4 +74,4 @@ The published FY2027 call includes a **QIQB Collaborative Research Special Progr
 - [qputer.com — curated quantum-computing news](https://www.qputer.com/)
 - [AISeng Tech — Quantum Brief, November 11, 2026](https://aisengtech.com/quantum-brief-2026-11-11/)
 
-Coverage checked through December 1, 2026. Near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
+Coverage checked through December 2, 2026. Near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
