@@ -1,7 +1,7 @@
 ---
 title: "Press Release: UOsaka Launches the SEAFOOD Quantum–HPC Platform"
 date: 2026-11-09
-lastmod: 2026-12-03
+lastmod: 2026-12-06
 authors:
   - hiroshi-ueda
 summary: "The University of Osaka has announced SEAFOOD, a new platform integrating the OCTOPUS supercomputer with superconducting quantum computers operated by QIQB."
@@ -17,13 +17,13 @@ The University of Osaka has announced the launch of **SEAFOOD** (Supercomputing 
 
 SEAFOOD connects the **OCTOPUS** supercomputer operated by the D3 Center with superconducting quantum computers operated by QIQB through the open-source quantum cloud platform **OQTOPUS**.
 
-The platform enables quantum and classical computations to be integrated within a single workflow and is scheduled to begin operation in December 2026.
+The platform enables quantum and classical computations to be integrated within a single workflow. The November 9 press release announced that operations would begin in December 2026; no specific start date has been identified in subsequent public announcements as of December 6, 2026.
 
 SEAFOOD was developed based on collaborative research led by Susumu Date at the D3 Center and Hiroshi Ueda at QIQB, together with their colleagues. As a proof of concept, the team implemented a quantum-selected configuration interaction (QSCI) workflow combining quantum sampling with large-scale classical computation. In the reported demonstration, a four-hydrogen quantum-chemistry calculation was executed as an integrated workflow between OCTOPUS and QIQB's Urchin quantum computer, reproducing the corresponding classical reference result.
 
 The November 9 press release outlines plans to provide trial access to SEAFOOD in fiscal year 2027 for up to approximately 10 research teams within The University of Osaka through the D3 Center's proposal-based use program and joint research with QIQB.
 
-The published FY2027 call includes a **Special Project for Joint Research with QIQB**, with applications due on **December 4, 2026 (must arrive by this date)**. The program plans to select one to five projects combining OCTOPUS with either Anemone (64 qubits) or Urchin (144 qubits). Project leaders must be full-time faculty or staff members, or students, at The University of Osaka. External collaborators may participate, but quantum computer access is restricted to university members and is subject to QIQB's access review. Results are expected in mid-February 2027, and the allocation period is April 1, 2027 to March 31, 2028. See the D3 Center's FY2027 application guidelines ([English](https://www.hpc.cmc.osaka-u.ac.jp/en/service/intro/research_proposal_based_use/) | [Japanese](https://www.hpc.cmc.osaka-u.ac.jp/service/intro/research_proposal_based_use/)) for eligibility and application details. The D3 Center's [deadline reminder](https://www.hpc.cmc.osaka-u.ac.jp/news/20261020/) also confirms the December 4 closing date.
+The FY2027 call included a **Special Project for Joint Research with QIQB**. The published application period ran from November 2 to **December 4, 2026**, and the stated deadline has passed. The program plans to select one to five projects combining OCTOPUS with either Anemone (64 qubits) or Urchin (144 qubits). Project leaders must be full-time faculty or staff members, or students, at The University of Osaka. External collaborators may participate, but quantum computer access is restricted to university members and is subject to QIQB's access review. Results are expected in mid-February 2027, and the allocation period is April 1, 2027 to March 31, 2028. See the D3 Center's FY2027 application guidelines ([English](https://www.hpc.cmc.osaka-u.ac.jp/en/service/intro/research_proposal_based_use/) | [Japanese](https://www.hpc.cmc.osaka-u.ac.jp/service/intro/research_proposal_based_use/)) for eligibility and application details. The D3 Center's [deadline reminder](https://www.hpc.cmc.osaka-u.ac.jp/news/20261020/) confirmed the December 4 closing date.
 
 [Read the full press release on the QIQB website](https://qiqb.osaka-u.ac.jp/newstopics/pr20261109)
 
@@ -75,4 +75,4 @@ The published FY2027 call includes a **Special Project for Joint Research with Q
 - [AISeng Tech — Quantum Brief, November 11, 2026](https://aisengtech.com/quantum-brief-2026-11-11/)
 - [Kurokawa Corporate Advisory — Japanese-language overview of quantum software and hybrid computing](https://kurporateadvisory.jp/articles/tech/quantum_startups_SW.html) (publication/update date not specified)
 
-Coverage checked through December 3, 2026. Near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
+Coverage checked through December 6, 2026. Near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
