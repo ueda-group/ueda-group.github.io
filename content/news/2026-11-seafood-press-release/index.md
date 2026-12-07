@@ -1,7 +1,7 @@
 ---
 title: "Press Release: UOsaka Launches the SEAFOOD Quantum–HPC Platform"
 date: 2026-11-09
-lastmod: 2026-12-06
+lastmod: 2026-12-07
 authors:
   - hiroshi-ueda
 summary: "The University of Osaka has announced SEAFOOD, a new platform integrating the OCTOPUS supercomputer with superconducting quantum computers operated by QIQB."
@@ -15,9 +15,9 @@ tags:
 
 The University of Osaka has announced the launch of **SEAFOOD** (Supercomputing Entangled by Ambitious Fusion of OQTOPUS and OCTOPUS at D3C), a new quantum–HPC collaborative computing platform developed jointly by the D3 Center and the Center for Quantum Information and Quantum Biology (QIQB).
 
-SEAFOOD connects the **OCTOPUS** supercomputer operated by the D3 Center with superconducting quantum computers operated by QIQB through the open-source quantum cloud platform **OQTOPUS**.
+SEAFOOD connects the **OCTOPUS** supercomputer operated by the D3 Center with superconducting quantum computers operated by QIQB through the open-source quantum cloud platform **OQTOPUS**. According to the university's announcement, this is the first integration in Japan of a domestically developed quantum computer and a supercomputer installed at the same university.
 
-The platform enables quantum and classical computations to be integrated within a single workflow. The November 9 press release announced that operations would begin in December 2026; no specific start date has been identified in subsequent public announcements as of December 6, 2026.
+The platform enables quantum and classical computations to be integrated within a single workflow. The November 9 press release announced that operations would begin in December 2026; no specific start date has been identified in subsequent public announcements as of December 7, 2026.
 
 SEAFOOD was developed based on collaborative research led by Susumu Date at the D3 Center and Hiroshi Ueda at QIQB, together with their colleagues. As a proof of concept, the team implemented a quantum-selected configuration interaction (QSCI) workflow combining quantum sampling with large-scale classical computation. In the reported demonstration, a four-hydrogen quantum-chemistry calculation was executed as an integrated workflow between OCTOPUS and QIQB's Urchin quantum computer, reproducing the corresponding classical reference result.
 
@@ -63,7 +63,7 @@ The FY2027 call included a **Special Project for Joint Research with QIQB**. The
 - [Science Report — “Osaka Connects OCTOPUS With Domestic Quantum Processors”](https://science.report/discover/osaka-connects-octopus-with-domestic-quantum-processors-120117/)
 - [FreeQuantumComputing — “Osaka Links Quantum Hardware With OCTOPUS Supercomputer”](https://www.freequantumcomputing.com/blog/osaka-seafood-quantum-hpc-platform/)
 - [Troy Technical — “SEAFOOD Platform: Osaka University’s Quantum-HPC Integration Timeline”](https://troy-technical.com/2026/11/15/seafood-platform-osaka-universitys-quantum-hpc-integration-timeline/)
-- [Troy Technical Japan — “SEAFOODプラットフォーム｜大阪大学が構築する量子・スパコン連携基盤の構成と運用時期”](https://troy-technical.jp/seafood%E3%83%97%E3%83%A9%E3%83%83%E3%83%88%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%EF%BD%9C%E5%A4%A7%E9%98%AA%E5%A4%A7%E5%AD%A6%E3%81%8C%E6%A7%8B%E7%AF%89%E3%81%99%E3%82%8B%E9%87%8F%E5%AD%90%E3%83%BB/)
+- [Troy Technical Japan — “SEAFOODプラットフォーム｜大阪大学が構築する量子・スパコン連携基盤の構成と運用時期”](https://troy-technical.jp/seafood%E3%83%97%E3%83%A9%E3%83%83%E3%83%88%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%EF%BD%9C%E5%A4%A7%E9%98%AA%E5%A4%A7%E5%AD%A6%E3%81%8C%E6%A7%8B%E7%AF%89%E3%81%99%E3%82%8B%E9%87%8F%E5%AD%90%E3%83%BB/) (November 22, 2026; see also the [November 24 correction notice](https://troy-technical.jp/%E3%80%90%E8%A8%82%E6%AD%A3%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%80%91seafood%EF%BC%88%E5%A4%A7%E9%98%AA%E5%A4%A7%E5%AD%A6%EF%BC%89%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E8%A8%98%E4%BA%8B/))
 - [Tomorrow’s Tech Future — “Osaka’s SEAFOOD Links a Quantum Chip to Its Supercomputer”](https://tomorrowstechfuture.com/osaka-seafood-quantum-platform/)
 - [Mindplex — “Osaka team links quantum computers and a supercomputer in a first for Japan”](https://magazine.mindplex.ai/post/osaka-team-links-quantum-computers-and-a-supercomputer-in-a-first-for-japan)
 - [Quantum Unzipped — “University of Osaka Integrates Domestic Superconducting Quantum Processors with OCTOPUS Supercomputer via SEAFOOD Platform”](https://quantumunzipped.com/briefings/university-of-osaka-integrates-domestic-superconducting-quantum-processors-wit-2)
@@ -75,4 +75,4 @@ The FY2027 call included a **Special Project for Joint Research with QIQB**. The
 - [AISeng Tech — Quantum Brief, November 11, 2026](https://aisengtech.com/quantum-brief-2026-11-11/)
 - [Kurokawa Corporate Advisory — Japanese-language overview of quantum software and hybrid computing](https://kurporateadvisory.jp/articles/tech/quantum_startups_SW.html) (publication/update date not specified)
 
-Coverage checked through December 6, 2026. Near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
+Coverage checked through December 7, 2026. Near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
