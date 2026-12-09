@@ -163,6 +163,7 @@ The following individual article URLs and matching headlines were found in publi
 
 {{< coverage-list title="Search-index-only newspaper candidates" >}}
 
+- [Yamanashi Nichinichi Shimbun (Sannichi Eye)](https://www.sannichi.co.jp/article/2026/12/09/80738732) (December 9, 13:46 according to the search index; matching individual article headline and related-news listing; direct retrieval unavailable)
 - [Kanagawa Shimbun (Kanaloco)](https://www.kanaloco.jp/news/culture/bunka/article-1327287.html) (December 9, 13:46 according to the search index; direct retrieval timed out)
 - [Shizuoka Shimbun DIGITAL](https://news.at-s.com/article/2116196) (December 9, 13:46 according to the search index; indexed excerpt includes a comment by Hiroshi Ueda on the goal of standardizing quantum–HPC integration; direct retrieval unavailable)
 - [Kochi Shimbun](https://www.kochinews.co.jp/article/detail/1073870?n=1&e=1034382) (December 9 according to the search index; matching headline and lead, direct retrieval unavailable)
