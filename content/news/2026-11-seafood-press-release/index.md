@@ -70,6 +70,16 @@ Kyodo News reported that the university had begun its combined quantum–superco
 - [47NEWS](https://www.47news.jp/15352947.html) (article page displays 15:00)
 - [Chunichi Shimbun Web](https://www.chunichi.co.jp/article/1351104) (15:00; updated 15:06)
 - [Tokyo Shimbun Digital](https://www.tokyo-np.co.jp/article/533792) (15:00)
+- [Niigata Nippo](https://www.niigata-nippo.co.jp/articles/-/958105) (13:46; updated 15:00)
+- [Kitanippon Shimbun (webun Plus)](https://webun.jp/articles/-/1144057) (13:46)
+- [Hokkoku Shimbun](https://www.hokkoku.co.jp/articles/-/2315620) (13:46)
+- [Fukui Shimbun Online](https://www.fukuishimbun.co.jp/articles/-/2767578) (13:46)
+- [Shinano Mainichi Shimbun Digital](https://www.shinmai.co.jp/news/article/gfkn2026120901000728) (13:46)
+- [Daily Sports Online](https://www.daily.co.jp/society/science/2026/12/09/0021118864.shtml) (13:50 according to article metadata)
+- [Sanyo Shimbun Digital](https://www.sanyonews.jp/article/2034975) (15:00; updated 15:05)
+- [Nishinippon Shimbun](https://www.nishinippon.co.jp/item/1569668/) (13:46)
+- [Minami-Nippon Shimbun](https://373news.com/news/national/detail/2026120901000728/) (13:46)
+- [Okinawa Times Plus](https://www.okinawatimes.co.jp/articles/-/1984520) (13:46)
 
 These are distinct online publication outlets or distribution platforms, not independent reports. Web publication by a newspaper or broadcaster does not itself establish print publication or an on-air broadcast.
 
@@ -102,4 +112,4 @@ These are distinct online publication outlets or distribution platforms, not ind
 - [DATACENTER NETWORK NEWS — “Univerzita v Ósace propojí superpočítač OCTOPUS s kvantovými procesory”](https://www.dc-nn.com/univerzita-v-osace-propoji-superpocitac-octopus-s-kvantovymi-procesory/) (December 8, 2026; Czech-language coverage based on Data Center Dynamics)
 - [Sutor Group — Daily Quantum Update](https://drbobsutor.substack.com/p/daily-quantum-update-for-wednesday-0c9) (November 18, 2026) and [Monthly Quantum Update Summary for November 2026: Japan](https://drbobsutor.substack.com/p/monthly-quantum-update-summary-for-d2c) (December 2, 2026 UTC; news roundups linking to the SDxCentral article)
 
-Coverage checked through the afternoon of December 9, 2026 (JST). Except for the separately tracked Kyodo News coverage, near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
+Coverage checked through the early evening of December 9, 2026 (JST). Except for the separately tracked Kyodo News coverage, near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
