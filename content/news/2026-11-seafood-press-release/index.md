@@ -190,6 +190,7 @@ Kyodo News reported that the university had begun its combined quantum–superco
 
 {{< coverage-list title="Other-language coverage and commentary" >}}
 
+- [Mediment News (메디먼트뉴스) — Korean-language report on the SEAFOOD platform](http://www.mmnews.co.kr/news/articleView.html?idxno=59339) (November 11, 2026; covers the hybrid workflow, four-hydrogen demonstration and planned trial access)
 - [Singularity Daily — Korean-language summary and commentary](https://singularitydaily.com/articles/japan-developed-quantum-computers-join-forces-with-a-supercomputer-at-the-university-of-osaka)
 - [Coreon Quantum Wire — Korean-language quantum news roundup](https://blog.coreon.build/blog/quantum-wire-2026-11-10/)
 - [Türkiye Kuantum Platformu — Turkish-language summary of the SEAFOOD announcement](https://kuantum.ssb.gov.tr/gelismeler/osaka-universitesinin-yerli-superiletken-kuantum-islemcileri-octopus-superbilgisayariyla-entegre-edildi) | [English edition](https://kuantum.ssb.gov.tr/en/developments/osaka-universitys-domestic-superconducting-quantum-processors-integrated-with-octopus-supercomputer) (the source citation is dated November 14, 2026; English page metadata gives December 7, 2026; both refer to Quantum Computing Report)
