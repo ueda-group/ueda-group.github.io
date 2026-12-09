@@ -99,6 +99,7 @@ Kyodo News reported that the university had begun its combined quantum–superco
 - [Chiba Nippo](https://www.chibanippo.co.jp/newspack/20261209/1703939) (14:59 according to search listing)
 - [Tokushima Shimbun Digital](https://www.topics.or.jp/articles/-/1538879) (13:46)
 - [Ehime Shimbun Online](https://www.ehime-np.co.jp/article/ky202611100509700010) (December 9; time not specified)
+- [Jomo Shimbun](https://www.jomo-news.co.jp/articles/-/1083296) (13:46)
 
 These are distinct online publication outlets or distribution platforms, not independent reports. Web publication by a newspaper or broadcaster does not itself establish print publication or an on-air broadcast.
 
