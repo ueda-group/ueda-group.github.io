@@ -29,6 +29,10 @@ The FY2027 call included a **Special Project for Joint Research with QIQB**. The
 
 ### Institutional and Related Announcements
 
+Select a category below to expand its source list. Counts represent listed entries, not the number of individual links or independent reports; language editions and related corrections may be grouped in a single entry.
+
+{{< coverage-list title="Institutional announcements" >}}
+
 - [Center for Quantum Information and Quantum Biology (QIQB), The University of Osaka — Japanese](https://qiqb.osaka-u.ac.jp/newstopics/pr20261109)
 - [Center for Quantum Information and Quantum Biology (QIQB), The University of Osaka — English](https://qiqb.osaka-u.ac.jp/en/newstopics/pr20261109)
 - [D3 Center, The University of Osaka](https://www.d3c.osaka-u.ac.jp/2026/11/public-20281109/)
@@ -41,7 +45,11 @@ The FY2027 call included a **Special Project for Joint Research with QIQB**. The
 - [SIP3 Quantum, National Institutes for Quantum Science and Technology (QST)](https://www.qst.go.jp/site/sip3/)
 - [Japan Science and Technology Agency (JST) — Q-LEAP, Quantum Information Processing Technology press announcements](https://www.jst.go.jp/stpp/q-leap/joho/press.html) (November 9, 2026)
 
+{{< /coverage-list >}}
+
 ### International Science News and Press-Release Distribution
+
+{{< coverage-list title="Science news and press-release distribution" >}}
 
 - [Asia Research News](https://www.asiaresearchnews.com/content/japan-developed-quantum-computers-join-forces-supercomputer-university-osaka-%E2%80%93-first-japan)
 - [EurekAlert!](https://www.eurekalert.org/news-releases/1151265)
@@ -53,93 +61,140 @@ The FY2027 call included a **Special Project for Joint Research with QIQB**. The
 - [QuantumWire](https://quantumwire.com/index.php/article/17944128518023.html)
 - [NewsBreak](https://www.newsbreak.com/news/4998091734399-japan-developed-quantum-computers-join-forces-with-a-supercomputer-at-the-university-of-osaka-a-first-in-japan) (November 10, 2026; press-release excerpt distributed via EurekAlert!)
 
+{{< /coverage-list >}}
 
 ### Kyodo News Coverage (December 9, 2026)
 
-Kyodo News reported that the university had begun its combined quantum–supercomputer initiative by December 9, highlighting potential applications in materials research and drug discovery. The original [Kyodo News report on NEWSjp](https://news.jp/i/1503257101861355623) was published at approximately 13:46 JST (the distribution feed lists 13:47). The following outlets published the same report or excerpts (times in JST; page timestamps may change after updates):
+Kyodo News reported that the university had begun its combined quantum–supercomputer initiative by December 9, highlighting potential applications in materials research and drug discovery. The original report was published at approximately 13:46 JST (the distribution feed lists 13:47). The lists below distinguish the original report and distinct web publication outlets (times in JST; page timestamps may change after updates). They do not represent independent reports. Publication on a newspaper or broadcaster website does not itself establish print publication or an on-air broadcast.
 
-- [Kumamoto Nichinichi Shimbun](https://kumanichi.com/articles/2066695) (13:46 in the earlier news listing; article page displays 15:00)
-- [Saitama Shimbun](https://www.saitama-np.co.jp/index.php/articles/226975) (13:46)
-- [Livedoor News](https://news.livedoor.com/article/detail/33018720/) (13:46)
-- [Chiba TV Plus](https://www.chiba-tv.com/plus/detail/2026122303327) (13:47; web publication, not a confirmed television broadcast)
-- [Kobe Shimbun NEXT](https://www.kobe-np.co.jp/news/zenkoku/compact/202612/0021118866.shtml) (13:50)
-- [Oita Godo Shimbun Gate](https://www.oita-press.co.jp/1002000000/2026/12/09/NP2026120901000727) (13:54)
+{{< coverage-list title="Newspaper websites" >}}
 
-- [Gifu Shimbun Digital](https://www.gifu-np.co.jp/articles/-/813964) (13:46)
+#### Hokkaido and Tohoku
+
+- [Hokkaido Shimbun Digital](https://www.hokkaido-np.co.jp/article/1423588/) (13:52; updated 15:07)
+- [To-o Nippo (Web To-o)](https://www.toonippo.co.jp/articles/-/2420694) (13:46 according to article metadata)
+- [Daily Tohoku](https://www.daily-tohoku.news/archives/2026120901000727) (14:59)
+- [Iwate Nippo Online](https://www.iwate-np.co.jp/article/kyodo/2026/12/9/1663886) (December 9; time not specified)
+- [Kahoku Shimpo Online](https://kahoku.news/articles/knp2026120901000727.html) (13:46; updated 15:01)
+- [Akita Sakigake Shimpo](https://www.sakigake.jp/news/article/20261209CO0060/) (13:46; updated 15:00)
+- [Yamagata Shimbun](https://www.yamagata-np.jp/news_core/index_pr.php?kate=Science_Environment_Health&no=2026120901000728) (13:46)
+- [Fukushima Minpo Digital](https://www.minpo.jp/articles/-/294705) (13:46)
+- [Fukushima Minyu](https://www.minyu-net.com/newspack/detail/2026120901000728) (13:46 according to search listing)
+
+#### Kanto
+
+- [Jomo Shimbun](https://www.jomo-news.co.jp/articles/-/1083296) (13:46)
 - [Shimotsuke Shimbun Digital](https://www.shimotsuke.co.jp/articles/-/1474440) (13:46)
-- [Nihonkai Shimbun (NetNihonkai)](https://www.nnn.co.jp/articles/-/842896) (13:46)
-- [Infoseek News](https://news.infoseek.co.jp/article/kyodo_1503257101861355623/) (13:46)
-- [47NEWS](https://www.47news.jp/15352947.html) (article page displays 15:00)
-- [Chunichi Shimbun Web](https://www.chunichi.co.jp/article/1351104) (15:00; updated 15:06)
+- [Saitama Shimbun](https://www.saitama-np.co.jp/index.php/articles/226975) (13:46)
+- [Chiba Nippo](https://www.chibanippo.co.jp/newspack/20261209/1703939) (14:59 according to search listing)
 - [Tokyo Shimbun Digital](https://www.tokyo-np.co.jp/article/533792) (15:00)
+
+#### Chubu
+
 - [Niigata Nippo](https://www.niigata-nippo.co.jp/articles/-/958105) (13:46; updated 15:00)
 - [Kitanippon Shimbun (webun Plus)](https://webun.jp/articles/-/1144057) (13:46)
 - [Hokkoku Shimbun](https://www.hokkoku.co.jp/articles/-/2315620) (13:46)
 - [Fukui Shimbun Online](https://www.fukuishimbun.co.jp/articles/-/2767578) (13:46)
 - [Shinano Mainichi Shimbun Digital](https://www.shinmai.co.jp/news/article/gfkn2026120901000728) (13:46)
+- [Gifu Shimbun Digital](https://www.gifu-np.co.jp/articles/-/813964) (13:46)
+- [Chunichi Shimbun Web](https://www.chunichi.co.jp/article/1351104) (15:00; updated 15:06)
+
+#### Kinki
+
+- [Kyoto Shimbun Digital](https://www.kyoto-np.co.jp/articles/-/1841297) (13:46)
+- [Kobe Shimbun NEXT](https://www.kobe-np.co.jp/news/zenkoku/compact/202612/0021118866.shtml) (13:50)
 - [Daily Sports Online](https://www.daily.co.jp/society/science/2026/12/09/0021118864.shtml) (13:50 according to article metadata)
+
+#### Chugoku
+
+- [Nihonkai Shimbun (NetNihonkai)](https://www.nnn.co.jp/articles/-/842896) (13:46)
+- [Sanin Chuo Shimpo Digital](https://www.sanin-chuo.co.jp/articles/-/1131287) (13:46 in article metadata; page displays 15:05)
 - [Sanyo Shimbun Digital](https://www.sanyonews.jp/article/2034975) (15:00; updated 15:05)
+- [Chugoku Shimbun Digital](https://www.chugoku-np.co.jp/articles/-/936964) (13:46; updated 15:00)
+
+#### Shikoku
+
+- [Tokushima Shimbun Digital](https://www.topics.or.jp/articles/-/1538879) (13:46)
+- [Shikoku Shimbun](http://www.shikoku-np.co.jp/national/science_environmental/20261209000403) (13:46)
+- [Ehime Shimbun Online](https://www.ehime-np.co.jp/article/ky202611100509700010) (December 9; time not specified)
+
+#### Kyushu and Okinawa
+
 - [Nishinippon Shimbun](https://www.nishinippon.co.jp/item/1569668/) (13:46)
+- [Saga Shimbun](https://www.saga-s.co.jp/articles/-/1846944) (13:46)
+- [Kumamoto Nichinichi Shimbun](https://kumanichi.com/articles/2066695) (13:46 in the earlier news listing; article page displays 15:00)
+- [Oita Godo Shimbun Gate](https://www.oita-press.co.jp/1002000000/2026/12/09/NP2026120901000727) (13:54)
 - [Minami-Nippon Shimbun](https://373news.com/news/national/detail/2026120901000728/) (13:46)
 - [Okinawa Times Plus](https://www.okinawatimes.co.jp/articles/-/1984520) (13:46)
-- [To-o Nippo (Web To-o)](https://www.toonippo.co.jp/articles/-/2420694) (13:46 according to article metadata)
-- [Daily Tohoku](https://www.daily-tohoku.news/archives/2026120901000727) (14:59)
-- [Iwate Nippo Online](https://www.iwate-np.co.jp/article/kyodo/2026/12/9/1663886) (December 9; time not specified)
-- [Kahoku Shimpo Online](https://kahoku.news/articles/knp2026120901000727.html) (13:46; updated 15:01)
-- [Yamagata Shimbun](https://www.yamagata-np.jp/news_core/index_pr.php?kate=Science_Environment_Health&no=2026120901000728) (13:46)
-- [Kyoto Shimbun Digital](https://www.kyoto-np.co.jp/articles/-/1841297) (13:46)
-- [Chugoku Shimbun Digital](https://www.chugoku-np.co.jp/articles/-/936964) (13:46; updated 15:00)
-- [Shikoku Shimbun](http://www.shikoku-np.co.jp/national/science_environmental/20261209000403) (13:46)
-- [Hokkaido Shimbun Digital](https://www.hokkaido-np.co.jp/article/1423588/) (13:52; updated 15:07)
-- [Fukushima Minpo Digital](https://www.minpo.jp/articles/-/294705) (13:46)
-- [Fukushima Minyu](https://www.minyu-net.com/newspack/detail/2026120901000728) (13:46 according to search listing)
-- [Sanin Chuo Shimpo Digital](https://www.sanin-chuo.co.jp/articles/-/1131287) (13:46 in article metadata; page displays 15:05)
-- [Saga Shimbun](https://www.saga-s.co.jp/articles/-/1846944) (13:46)
 - [Ryukyu Shimpo](https://ryukyushimpo.jp/kyodo/entry-5632563.html) (13:46; updated 15:31)
-- [Excite News](https://www.excite.co.jp/news/article/Kyodo_1503257101861355623/) (13:47; article title, description and Kyodo ID verified in page metadata)
-- [Akita Sakigake Shimpo](https://www.sakigake.jp/news/article/20261209CO0060/) (13:46; updated 15:00)
-- [Chiba Nippo](https://www.chibanippo.co.jp/newspack/20261209/1703939) (14:59 according to search listing)
-- [Tokushima Shimbun Digital](https://www.topics.or.jp/articles/-/1538879) (13:46)
-- [Ehime Shimbun Online](https://www.ehime-np.co.jp/article/ky202611100509700010) (December 9; time not specified)
-- [Jomo Shimbun](https://www.jomo-news.co.jp/articles/-/1083296) (13:46)
 
-These are distinct online publication outlets or distribution platforms, not independent reports. Web publication by a newspaper or broadcaster does not itself establish print publication or an on-air broadcast.
+{{< /coverage-list >}}
+
+{{< coverage-list title="News agency and news portals" >}}
+
+- [Kyodo News / NEWSjp — original report](https://news.jp/i/1503257101861355623) (approximately 13:46; distribution feed lists 13:47)
+- [47NEWS](https://www.47news.jp/15352947.html) (article page displays 15:00)
+- [Livedoor News](https://news.livedoor.com/article/detail/33018720/) (13:46)
+- [Infoseek News](https://news.infoseek.co.jp/article/kyodo_1503257101861355623/) (13:46)
+- [Excite News](https://www.excite.co.jp/news/article/Kyodo_1503257101861355623/) (13:47; article title, description and Kyodo ID verified in page metadata)
+
+{{< /coverage-list >}}
+
+{{< coverage-list title="Broadcaster websites" >}}
+
+- [Chiba TV Plus](https://www.chiba-tv.com/plus/detail/2026122303327) (13:47; web publication, not a confirmed television broadcast)
+
+{{< /coverage-list >}}
 
 ### Secondary Coverage and Commentary
+
+{{< coverage-list title="English-language coverage and commentary" >}}
 
 - [The Quantum Insider — “SEAFOOD Puts OCTOPUS and Quantum Computers on the Same Menu”](https://thequantuminsider.com/2026/11/11/seafood-puts-octopus-and-quantum-computers-on-the-same-menu/)
 - [Quantum Computing Report — “University of Osaka Integrates Domestic Superconducting Quantum Processors with OCTOPUS Supercomputer via SEAFOOD Platform”](https://quantumcomputingreport.com/university-of-osaka-integrates-domestic-superconducting-quantum-processors-with-octopus-supercomputer-via-seafood-platform/)
 - [HPCwire — “University of Osaka Links OCTOPUS Supercomputer to Quantum Computers with SEAFOOD”](https://www.hpcwire.com/off-the-wire/university-of-osaka-links-octopus-supercomputer-to-quantum-computers-with-seafood/)
 - [Data Center Dynamics — “University of Osaka launches SEAFOOD platform to link Octopus supercomputer with quantum processors”](https://www.datacenterdynamics.com/en/news/university-of-osaka-launches-seafood-platform-to-link-octopus-supercomputer-with-quantum-processors/)
 - [SDxCentral — “University of Osaka launches SEAFOOD platform to link Octopus supercomputer with quantum processors”](https://www.sdxcentral.com/news/university-of-osaka-launches-seafood-platform-to-link-octopus-supercomputer-with-quantum-processors/) (November 18, 2026; related coverage by the same journalist as Data Center Dynamics)
-- [Data Center Café — Japanese-language republication of the Data Center Dynamics coverage](https://cafe-dc.com/hpc/university-of-osaka-launches-seafood-platform-to-link-octopus-supercomputer/)
 - [Quantum Zeitgeist — “The University of Osaka’s D3 Center and Quantum Information”](https://quantumzeitgeist.com/seafood-osaka-university-quantum-information-d3/)
-- [blueqat news — Japanese-language coverage](https://news.blueqat.app/post/3730)
 - [Science Report — “Osaka Connects OCTOPUS With Domestic Quantum Processors”](https://science.report/discover/osaka-connects-octopus-with-domestic-quantum-processors-120117/)
 - [FreeQuantumComputing — “Osaka Links Quantum Hardware With OCTOPUS Supercomputer”](https://www.freequantumcomputing.com/blog/osaka-seafood-quantum-hpc-platform/)
 - [Troy Technical — “SEAFOOD Platform: Osaka University’s Quantum-HPC Integration Timeline”](https://troy-technical.com/2026/11/15/seafood-platform-osaka-universitys-quantum-hpc-integration-timeline/)
-- [Troy Technical Japan — “SEAFOODプラットフォーム｜大阪大学が構築する量子・スパコン連携基盤の構成と運用時期”](https://troy-technical.jp/seafood%E3%83%97%E3%83%A9%E3%83%83%E3%83%88%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%EF%BD%9C%E5%A4%A7%E9%98%AA%E5%A4%A7%E5%AD%A6%E3%81%8C%E6%A7%8B%E7%AF%89%E3%81%99%E3%82%8B%E9%87%8F%E5%AD%90%E3%83%BB/) (November 22, 2026; see also the [November 24 correction notice](https://troy-technical.jp/%E3%80%90%E8%A8%82%E6%AD%A3%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%80%91seafood%EF%BC%88%E5%A4%A7%E9%98%AA%E5%A4%A7%E5%AD%A6%EF%BC%89%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E8%A8%98%E4%BA%8B/))
 - [Tomorrow’s Tech Future — “Osaka’s SEAFOOD Links a Quantum Chip to Its Supercomputer”](https://tomorrowstechfuture.com/osaka-seafood-quantum-platform/)
 - [Mindplex — “Osaka team links quantum computers and a supercomputer in a first for Japan”](https://magazine.mindplex.ai/post/osaka-team-links-quantum-computers-and-a-supercomputer-in-a-first-for-japan)
 - [Quantum Unzipped — “University of Osaka Integrates Domestic Superconducting Quantum Processors with OCTOPUS Supercomputer via SEAFOOD Platform”](https://quantumunzipped.com/briefings/university-of-osaka-integrates-domestic-superconducting-quantum-processors-wit-2)
-- [Singularity Daily — Korean-language summary and commentary](https://singularitydaily.com/articles/japan-developed-quantum-computers-join-forces-with-a-supercomputer-at-the-university-of-osaka)
-- [Coreon Quantum Wire — Korean-language quantum news roundup](https://blog.coreon.build/blog/quantum-wire-2026-11-10/)
 - [The Qubit Report — November 10, 2026 roundup](https://thequbitreport.com/uncategorized/2026/11/10/the-qubit-report-november-10-2026/)
 - [Quantum Brief — “University of Osaka launches SEAFOOD, a quantum–HPC platform linking its OCTOPUS supercomputer to Japanese-built quantum computers through OQTOPUS”](https://quantumbrief.ca/news/osaka-university-seafood-quantum-hpc-platform/)
 - [qputer.com — curated quantum-computing news](https://www.qputer.com/)
 - [AISeng Tech — Quantum Brief, November 11, 2026](https://aisengtech.com/quantum-brief-2026-11-11/)
-- [Kurokawa Corporate Advisory — Japanese-language overview of quantum software and hybrid computing](https://kurporateadvisory.jp/articles/tech/quantum_startups_SW.html) (publication/update date not specified)
 - [Qiskit Fall Fest Malaysia — Quantum Weekly, November 16, 2026](https://qiskitfallfestmalaysia.site/news/quantum-weekly-2026-11-16) (community news roundup)
-- [Türkiye Kuantum Platformu — Turkish-language summary of the SEAFOOD announcement](https://kuantum.ssb.gov.tr/gelismeler/osaka-universitesinin-yerli-superiletken-kuantum-islemcileri-octopus-superbilgisayariyla-entegre-edildi) (November 14, 2026, as displayed on the article; cites Quantum Computing Report)
-- [DATACENTER NETWORK NEWS — “Univerzita v Ósace propojí superpočítač OCTOPUS s kvantovými procesory”](https://www.dc-nn.com/univerzita-v-osace-propoji-superpocitac-octopus-s-kvantovymi-procesory/) (December 8, 2026; Czech-language coverage based on Data Center Dynamics)
 - [Sutor Group — Daily Quantum Update](https://drbobsutor.substack.com/p/daily-quantum-update-for-wednesday-0c9) (November 18, 2026) and [Monthly Quantum Update Summary for November 2026: Japan](https://drbobsutor.substack.com/p/monthly-quantum-update-summary-for-d2c) (December 2, 2026 UTC; news roundups linking to the SDxCentral article)
 - [The Quantum Computer](https://thequantumcomputer.com/briefing/university-of-osaka-s-seafood-platform-bridges-supercomputin-de49f5) (November 21, 2026; briefing citing The Quantum Insider)
 - [PhotonDispatch](https://photondispatch.com/news/osaka-seafood-octopus-quantum-hpc-platform) (November 12, 2026; summary citing The Quantum Insider and Date Laboratory)
-- [The Intelligent](https://theintelligent.jp/kexue/2026/osaka-university-seafood-hybrid) (November 16, 2026, JST; Japanese-language coverage)
-- [Quantum Business Magazine](https://quantumbusinessmagazine.com/2026/11/14/%E5%A4%A7%E9%98%AA%E5%A4%A7%E5%AD%A6%E3%80%81%E5%9B%BD%E5%86%85%E8%A3%BD%E8%B6%85%E4%BC%9D%E9%87%8F%E5%AD%90%E3%83%97%E3%83%AD%E3%82%BB%E3%83%83%E3%82%B5%E3%82%92seafood%E3%83%97%E3%83%A9/) (November 14, 2026; Japanese-language coverage, public excerpt verified)
-- [QTC / 量科网](https://www.qtc.com.cn/flash/179444512644190.html) (November 12, 2026; Chinese-language news brief, public excerpt verified)
 - [The Quantum Dragon Chronicle](https://bsiegelwax.substack.com/p/the-quantum-dragon-chronicle-c58) (December 1, 2026; monthly news roundup citing Asia Research News)
 - [BeyondLEO](https://beyondleo.com/reports/University_of_Osaka_links_its_supercomputer_to_home_built_quantum_computers_999.html) (November 11, 2026; English-language summary; original university release dated November 9)
 - [QuantumNews.in](https://quantumnews.in/article/quantum-computing/university-osaka-integrates-domestic-superconducting-quantum-processors-octopus-supercomputer-via-seafood-platform) (November 14, 2026; republication of Quantum Computing Report with an AI audio-summary feature, not a verified broadcast)
+
+{{< /coverage-list >}}
+
+{{< coverage-list title="Japanese-language coverage and commentary" >}}
+
+- [Data Center Café — Japanese-language republication of the Data Center Dynamics coverage](https://cafe-dc.com/hpc/university-of-osaka-launches-seafood-platform-to-link-octopus-supercomputer/)
+- [blueqat news — Japanese-language coverage](https://news.blueqat.app/post/3730)
+- [Troy Technical Japan — “SEAFOODプラットフォーム｜大阪大学が構築する量子・スパコン連携基盤の構成と運用時期”](https://troy-technical.jp/seafood%E3%83%97%E3%83%A9%E3%83%83%E3%83%88%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%EF%BD%9C%E5%A4%A7%E9%98%AA%E5%A4%A7%E5%AD%A6%E3%81%8C%E6%A7%8B%E7%AF%89%E3%81%99%E3%82%8B%E9%87%8F%E5%AD%90%E3%83%BB/) (November 22, 2026; see also the [November 24 correction notice](https://troy-technical.jp/%E3%80%90%E8%A8%82%E6%AD%A3%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%80%91seafood%EF%BC%88%E5%A4%A7%E9%98%AA%E5%A4%A7%E5%AD%A6%EF%BC%89%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E8%A8%98%E4%BA%8B/))
+- [Kurokawa Corporate Advisory — Japanese-language overview of quantum software and hybrid computing](https://kurporateadvisory.jp/articles/tech/quantum_startups_SW.html) (publication/update date not specified)
+- [Quantum Business Magazine](https://quantumbusinessmagazine.com/2026/11/14/%E5%A4%A7%E9%98%AA%E5%A4%A7%E5%AD%A6%E3%80%81%E5%9B%BD%E5%86%85%E8%A3%BD%E8%B6%85%E4%BC%9D%E9%87%8F%E5%AD%90%E3%83%97%E3%83%AD%E3%82%BB%E3%83%83%E3%82%B5%E3%82%92seafood%E3%83%97%E3%83%A9/) (November 14, 2026; Japanese-language coverage, public excerpt verified)
+- [The Intelligent](https://theintelligent.jp/kexue/2026/osaka-university-seafood-hybrid) (November 16, 2026, JST; Japanese-language coverage)
+
+{{< /coverage-list >}}
+
+{{< coverage-list title="Other-language coverage and commentary" >}}
+
+- [Singularity Daily — Korean-language summary and commentary](https://singularitydaily.com/articles/japan-developed-quantum-computers-join-forces-with-a-supercomputer-at-the-university-of-osaka)
+- [Coreon Quantum Wire — Korean-language quantum news roundup](https://blog.coreon.build/blog/quantum-wire-2026-11-10/)
+- [Türkiye Kuantum Platformu — Turkish-language summary of the SEAFOOD announcement](https://kuantum.ssb.gov.tr/gelismeler/osaka-universitesinin-yerli-superiletken-kuantum-islemcileri-octopus-superbilgisayariyla-entegre-edildi) (November 14, 2026, as displayed on the article; cites Quantum Computing Report)
+- [DATACENTER NETWORK NEWS — “Univerzita v Ósace propojí superpočítač OCTOPUS s kvantovými procesory”](https://www.dc-nn.com/univerzita-v-osace-propoji-superpocitac-octopus-s-kvantovymi-procesory/) (December 8, 2026; Czech-language coverage based on Data Center Dynamics)
+- [QTC / 量科网](https://www.qtc.com.cn/flash/179444512644190.html) (November 12, 2026; Chinese-language news brief, public excerpt verified)
+
+{{< /coverage-list >}}
 
 Coverage checked through the evening of December 9, 2026 (JST). Except for the separately tracked Kyodo News coverage, near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
