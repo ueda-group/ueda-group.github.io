@@ -103,3 +103,68 @@ body:not(.home) h1 {
   font-size: 2.4rem !important;
   line-height: 1.2 !important;
 }
+
+/* Counted coverage lists: native details/summary, no JavaScript required. */
+.coverage-list {
+  margin: 0.65rem 0;
+  border: 1px solid rgba(148, 163, 184, 0.38);
+  border-radius: 0.5rem;
+  overflow-wrap: anywhere;
+}
+
+.coverage-list > summary {
+  display: list-item;
+  list-style: revert;
+  cursor: pointer;
+  padding: 0.8rem 1rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.coverage-list > summary:hover {
+  background: rgba(148, 163, 184, 0.12);
+}
+
+.coverage-list > summary:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+  border-radius: 0.5rem;
+}
+
+.coverage-list-count {
+  display: inline-block;
+  margin-inline-start: 0.35em;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.coverage-list-body {
+  border-top: 1px solid rgba(148, 163, 184, 0.25);
+  padding: 0.65rem 1rem 0.9rem;
+  font-size: 0.94em;
+}
+
+.coverage-list-body ul {
+  margin-top: 0.4rem;
+  margin-bottom: 0.65rem;
+}
+
+.coverage-list-body li {
+  margin: 0.35rem 0;
+}
+
+.coverage-list-body h4 {
+  font-size: 1em;
+  font-weight: 600;
+  margin-top: 1.15rem;
+  margin-bottom: 0.4rem;
+}
+
+.coverage-list-body > :first-child {
+  margin-top: 0;
+}
+
+.coverage-list-body > :last-child {
+  margin-bottom: 0;
+}
