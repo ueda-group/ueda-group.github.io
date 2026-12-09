@@ -54,16 +54,24 @@ The FY2027 call included a **Special Project for Joint Research with QIQB**. The
 
 ### Kyodo News Coverage (December 9, 2026)
 
-Kyodo News reported that the university had begun its combined quantum–supercomputer initiative by December 9, highlighting potential applications in materials research and drug discovery. The following outlets published the same report or excerpts (times in JST):
+Kyodo News reported that the university had begun its combined quantum–supercomputer initiative by December 9, highlighting potential applications in materials research and drug discovery. The original [Kyodo News report on NEWSjp](https://news.jp/i/1503257101861355623) was published at approximately 13:46 JST (the distribution feed lists 13:47). The following outlets published the same report or excerpts (times in JST; page timestamps may change after updates):
 
-- [Kumamoto Nichinichi Shimbun](https://kumanichi.com/articles/2066695) (13:46)
+- [Kumamoto Nichinichi Shimbun](https://kumanichi.com/articles/2066695) (13:46 in the earlier news listing; article page displays 15:00)
 - [Saitama Shimbun](https://www.saitama-np.co.jp/index.php/articles/226975) (13:46)
 - [Livedoor News](https://news.livedoor.com/article/detail/33018720/) (13:46)
 - [Chiba TV Plus](https://www.chiba-tv.com/plus/detail/2026122303327) (13:47; web publication, not a confirmed television broadcast)
 - [Kobe Shimbun NEXT](https://www.kobe-np.co.jp/news/zenkoku/compact/202612/0021118866.shtml) (13:50)
 - [Oita Godo Shimbun Gate](https://www.oita-press.co.jp/1002000000/2026/12/09/NP2026120901000727) (13:54)
 
-These are distinct publication outlets, not independent reports.
+- [Gifu Shimbun Digital](https://www.gifu-np.co.jp/articles/-/813964) (13:46)
+- [Shimotsuke Shimbun Digital](https://www.shimotsuke.co.jp/articles/-/1474440) (13:46)
+- [Nihonkai Shimbun (NetNihonkai)](https://www.nnn.co.jp/articles/-/842896) (13:46)
+- [Infoseek News](https://news.infoseek.co.jp/article/kyodo_1503257101861355623/) (13:46)
+- [47NEWS](https://www.47news.jp/15352947.html) (article page displays 15:00)
+- [Chunichi Shimbun Web](https://www.chunichi.co.jp/article/1351104) (15:00; updated 15:06)
+- [Tokyo Shimbun Digital](https://www.tokyo-np.co.jp/article/533792) (15:00)
+
+These are distinct online publication outlets or distribution platforms, not independent reports. Web publication by a newspaper or broadcaster does not itself establish print publication or an on-air broadcast.
 
 ### Secondary Coverage and Commentary
 
@@ -94,4 +102,4 @@ These are distinct publication outlets, not independent reports.
 - [DATACENTER NETWORK NEWS — “Univerzita v Ósace propojí superpočítač OCTOPUS s kvantovými procesory”](https://www.dc-nn.com/univerzita-v-osace-propoji-superpocitac-octopus-s-kvantovymi-procesory/) (December 8, 2026; Czech-language coverage based on Data Center Dynamics)
 - [Sutor Group — Daily Quantum Update](https://drbobsutor.substack.com/p/daily-quantum-update-for-wednesday-0c9) (November 18, 2026) and [Monthly Quantum Update Summary for November 2026: Japan](https://drbobsutor.substack.com/p/monthly-quantum-update-summary-for-d2c) (December 2, 2026 UTC; news roundups linking to the SDxCentral article)
 
-Coverage checked through December 9, 2026. Except for the separately tracked Kyodo News coverage, near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
+Coverage checked through the afternoon of December 9, 2026 (JST). Except for the separately tracked Kyodo News coverage, near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
