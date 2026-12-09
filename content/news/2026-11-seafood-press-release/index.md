@@ -72,7 +72,7 @@ Kyodo News reported that the university had begun its combined quantum–superco
 #### Hokkaido and Tohoku
 
 - [Hokkaido Shimbun Digital](https://www.hokkaido-np.co.jp/article/1423588/) (13:52; updated 15:07)
-- [To-o Nippo (Web To-o)](https://www.toonippo.co.jp/articles/-/2420694) (13:46 according to article metadata)
+- [To-o Nippo (Web To-o)](https://www.toonippo.co.jp/articles/-/2420694) | [linked detailed article](https://www.toonippo.co.jp/articles/-/2420692) (13:46 according to article metadata; detailed article requires reader membership, full text not verified)
 - [Daily Tohoku](https://www.daily-tohoku.news/archives/2026120901000727) (14:59)
 - [Iwate Nippo Online](https://www.iwate-np.co.jp/article/kyodo/2026/12/9/1663886) (December 9; time not specified)
 - [Kahoku Shimpo Online](https://kahoku.news/articles/knp2026120901000727.html) (13:46; updated 15:01)
