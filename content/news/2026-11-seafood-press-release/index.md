@@ -17,7 +17,7 @@ The University of Osaka has announced the launch of **SEAFOOD** (Supercomputing 
 
 SEAFOOD connects the **OCTOPUS** supercomputer operated by the D3 Center with superconducting quantum computers operated by QIQB through the open-source quantum cloud platform **OQTOPUS**. According to the university's announcement, this is the first integration in Japan of a domestically developed quantum computer and a supercomputer installed at the same university.
 
-The platform enables quantum and classical computations to be integrated within a single workflow. The November 9 press release announced that operations would begin in December 2026; no specific start date has been identified in subsequent public announcements as of December 9, 2026.
+The platform enables quantum and classical computations to be integrated within a single workflow. The November 9 press release announced that operations would begin in December 2026; Kyodo News reported on December 9 that the combined computing initiative had begun by that date. The precise operational start date has not been specified in the public sources reviewed.
 
 SEAFOOD was developed based on collaborative research led by Susumu Date at the D3 Center and Hiroshi Ueda at QIQB, together with their colleagues. As a proof of concept, the team implemented a quantum-selected configuration interaction (QSCI) workflow combining quantum sampling with large-scale classical computation. In the reported demonstration, a four-hydrogen quantum-chemistry calculation was executed as an integrated workflow between OCTOPUS and QIQB's Urchin quantum computer, reproducing the corresponding classical reference result.
 
@@ -52,6 +52,19 @@ The FY2027 call included a **Special Project for Joint Research with QIQB**. The
 - [Scienmag](https://scienmag.com/university-of-osaka-integrates-domestic-quantum-computer-with-octopus-supercomputer-platform/)
 - [QuantumWire](https://quantumwire.com/index.php/article/17944128518023.html)
 
+### Kyodo News Coverage (December 9, 2026)
+
+Kyodo News reported that the university had begun its combined quantum–supercomputer initiative by December 9, highlighting potential applications in materials research and drug discovery. The following outlets published the same report or excerpts (times in JST):
+
+- [Kumamoto Nichinichi Shimbun](https://kumanichi.com/articles/2066695) (13:46)
+- [Saitama Shimbun](https://www.saitama-np.co.jp/index.php/articles/226975) (13:46)
+- [Livedoor News](https://news.livedoor.com/article/detail/33018720/) (13:46)
+- [Chiba TV Plus](https://www.chiba-tv.com/plus/detail/2026122303327) (13:47; web publication, not a confirmed television broadcast)
+- [Kobe Shimbun NEXT](https://www.kobe-np.co.jp/news/zenkoku/compact/202612/0021118866.shtml) (13:50)
+- [Oita Godo Shimbun Gate](https://www.oita-press.co.jp/1002000000/2026/12/09/NP2026120901000727) (13:54)
+
+These are distinct publication outlets, not independent reports.
+
 ### Secondary Coverage and Commentary
 
 - [The Quantum Insider — “SEAFOOD Puts OCTOPUS and Quantum Computers on the Same Menu”](https://thequantuminsider.com/2026/11/11/seafood-puts-octopus-and-quantum-computers-on-the-same-menu/)
@@ -81,4 +94,4 @@ The FY2027 call included a **Special Project for Joint Research with QIQB**. The
 - [DATACENTER NETWORK NEWS — “Univerzita v Ósace propojí superpočítač OCTOPUS s kvantovými procesory”](https://www.dc-nn.com/univerzita-v-osace-propoji-superpocitac-octopus-s-kvantovymi-procesory/) (December 8, 2026; Czech-language coverage based on Data Center Dynamics)
 - [Sutor Group — Daily Quantum Update](https://drbobsutor.substack.com/p/daily-quantum-update-for-wednesday-0c9) (November 18, 2026) and [Monthly Quantum Update Summary for November 2026: Japan](https://drbobsutor.substack.com/p/monthly-quantum-update-summary-for-d2c) (December 2, 2026 UTC; news roundups linking to the SDxCentral article)
 
-Coverage checked through December 9, 2026. Near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
+Coverage checked through December 9, 2026. Except for the separately tracked Kyodo News coverage, near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
