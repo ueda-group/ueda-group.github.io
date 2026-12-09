@@ -104,6 +104,7 @@ Kyodo News reported that the university had begun its combined quantum–superco
 - [Kyoto Shimbun Digital](https://www.kyoto-np.co.jp/articles/-/1841297) (13:46)
 - [Kobe Shimbun NEXT](https://www.kobe-np.co.jp/news/zenkoku/compact/202612/0021118866.shtml) (13:50)
 - [Daily Sports Online](https://www.daily.co.jp/society/science/2026/12/09/0021118864.shtml) (13:50 according to article metadata)
+- [Nara Shimbun Digital](https://www.nara-np.co.jp/global/2026120901000727.html) (December 9; headline verified on article page, full text requires subscription; publication time not confirmed)
 
 #### Chugoku
 
