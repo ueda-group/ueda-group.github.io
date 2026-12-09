@@ -34,8 +34,8 @@ The FY2027 call included a **Special Project for Joint Research with QIQB**. The
 - [D3 Center, The University of Osaka](https://www.d3c.osaka-u.ac.jp/2026/11/public-20281109/)
 - [D3 Center High Performance Computing System — Japanese](https://www.hpc.cmc.osaka-u.ac.jp/news/20261119/)
 - [D3 Center High Performance Computing System — English](https://www.hpc.cmc.osaka-u.ac.jp/en/news/20261119/)
-- [Date Laboratory, D3 Center, The University of Osaka](https://www.ais.d3c.osaka-u.ac.jp/20261109-hpcqc-int-pressrelease/)
-- [Quantum Software Research Hub (QSRH)](https://qsrh.jp/news/%E3%80%90%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E3%80%91%EF%BC%BC%E3%82%B9%E3%83%91%E3%82%B3%E3%83%B3x%E9%87%8F%E5%AD%90%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC/)
+- [Date Laboratory, D3 Center, The University of Osaka — Japanese](https://www.ais.d3c.osaka-u.ac.jp/20261109-hpcqc-int-pressrelease/) | [English](https://www.ais.d3c.osaka-u.ac.jp/en/20261109-hpcqc-int-pressrelease/)
+- [Quantum Software Research Hub (QSRH) — Japanese](https://qsrh.jp/news/%E3%80%90%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E3%80%91%EF%BC%BC%E3%82%B9%E3%83%91%E3%82%B3%E3%83%B3x%E9%87%8F%E5%AD%90%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC/) | [English](https://qsrh.jp/en/news/press-releasejapan-developed-quantum-computers-join-forces-with-a-supercomputer-at-the-university-of-osaka-a-first-in-japan/) (English version posted November 10, 2026)
 - [Q-Portal, RIKEN](https://q-portal.riken.jp/topics?lang=ja)
 - [Quantum Technology Innovation Hubs (QIH), RIKEN](https://qih.riken.jp/en/archive.html)
 - [SIP3 Quantum, National Institutes for Quantum Science and Technology (QST)](https://www.qst.go.jp/site/sip3/)
@@ -51,6 +51,8 @@ The FY2027 call included a **Special Project for Joint Research with QIQB**. The
 - [RealTech Media](https://realtech.media/news/rt-be9b4c941ca8c88e1287aa7a_osaka_university_links/)
 - [Scienmag](https://scienmag.com/university-of-osaka-integrates-domestic-quantum-computer-with-octopus-supercomputer-platform/)
 - [QuantumWire](https://quantumwire.com/index.php/article/17944128518023.html)
+- [NewsBreak](https://www.newsbreak.com/news/4998091734399-japan-developed-quantum-computers-join-forces-with-a-supercomputer-at-the-university-of-osaka-a-first-in-japan) (November 10, 2026; press-release excerpt distributed via EurekAlert!)
+
 
 ### Kyodo News Coverage (December 9, 2026)
 
@@ -131,5 +133,13 @@ These are distinct online publication outlets or distribution platforms, not ind
 - [Türkiye Kuantum Platformu — Turkish-language summary of the SEAFOOD announcement](https://kuantum.ssb.gov.tr/gelismeler/osaka-universitesinin-yerli-superiletken-kuantum-islemcileri-octopus-superbilgisayariyla-entegre-edildi) (November 14, 2026, as displayed on the article; cites Quantum Computing Report)
 - [DATACENTER NETWORK NEWS — “Univerzita v Ósace propojí superpočítač OCTOPUS s kvantovými procesory”](https://www.dc-nn.com/univerzita-v-osace-propoji-superpocitac-octopus-s-kvantovymi-procesory/) (December 8, 2026; Czech-language coverage based on Data Center Dynamics)
 - [Sutor Group — Daily Quantum Update](https://drbobsutor.substack.com/p/daily-quantum-update-for-wednesday-0c9) (November 18, 2026) and [Monthly Quantum Update Summary for November 2026: Japan](https://drbobsutor.substack.com/p/monthly-quantum-update-summary-for-d2c) (December 2, 2026 UTC; news roundups linking to the SDxCentral article)
+- [The Quantum Computer](https://thequantumcomputer.com/briefing/university-of-osaka-s-seafood-platform-bridges-supercomputin-de49f5) (November 21, 2026; briefing citing The Quantum Insider)
+- [PhotonDispatch](https://photondispatch.com/news/osaka-seafood-octopus-quantum-hpc-platform) (November 12, 2026; summary citing The Quantum Insider and Date Laboratory)
+- [The Intelligent](https://theintelligent.jp/kexue/2026/osaka-university-seafood-hybrid) (November 16, 2026, JST; Japanese-language coverage)
+- [Quantum Business Magazine](https://quantumbusinessmagazine.com/2026/11/14/%E5%A4%A7%E9%98%AA%E5%A4%A7%E5%AD%A6%E3%80%81%E5%9B%BD%E5%86%85%E8%A3%BD%E8%B6%85%E4%BC%9D%E9%87%8F%E5%AD%90%E3%83%97%E3%83%AD%E3%82%BB%E3%83%83%E3%82%B5%E3%82%92seafood%E3%83%97%E3%83%A9/) (November 14, 2026; Japanese-language coverage, public excerpt verified)
+- [QTC / 量科网](https://www.qtc.com.cn/flash/179444512644190.html) (November 12, 2026; Chinese-language news brief, public excerpt verified)
+- [The Quantum Dragon Chronicle](https://bsiegelwax.substack.com/p/the-quantum-dragon-chronicle-c58) (December 1, 2026; monthly news roundup citing Asia Research News)
+- [BeyondLEO](https://beyondleo.com/reports/University_of_Osaka_links_its_supercomputer_to_home_built_quantum_computers_999.html) (November 11, 2026; English-language summary; original university release dated November 9)
+- [QuantumNews.in](https://quantumnews.in/article/quantum-computing/university-osaka-integrates-domestic-superconducting-quantum-processors-octopus-supercomputer-via-seafood-platform) (November 14, 2026; republication of Quantum Computing Report with an AI audio-summary feature, not a verified broadcast)
 
 Coverage checked through the evening of December 9, 2026 (JST). Except for the separately tracked Kyodo News coverage, near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
