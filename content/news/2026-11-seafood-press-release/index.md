@@ -80,6 +80,14 @@ Kyodo News reported that the university had begun its combined quantum–superco
 - [Nishinippon Shimbun](https://www.nishinippon.co.jp/item/1569668/) (13:46)
 - [Minami-Nippon Shimbun](https://373news.com/news/national/detail/2026120901000728/) (13:46)
 - [Okinawa Times Plus](https://www.okinawatimes.co.jp/articles/-/1984520) (13:46)
+- [To-o Nippo (Web To-o)](https://www.toonippo.co.jp/articles/-/2420694) (13:46 according to article metadata)
+- [Daily Tohoku](https://www.daily-tohoku.news/archives/2026120901000727) (14:59)
+- [Iwate Nippo Online](https://www.iwate-np.co.jp/article/kyodo/2026/12/9/1663886) (December 9; time not specified)
+- [Kahoku Shimpo Online](https://kahoku.news/articles/knp2026120901000727.html) (13:46; updated 15:01)
+- [Yamagata Shimbun](https://www.yamagata-np.jp/news_core/index_pr.php?kate=Science_Environment_Health&no=2026120901000728) (13:46)
+- [Kyoto Shimbun Digital](https://www.kyoto-np.co.jp/articles/-/1841297) (13:46)
+- [Chugoku Shimbun Digital](https://www.chugoku-np.co.jp/articles/-/936964) (13:46; updated 15:00)
+- [Shikoku Shimbun](http://www.shikoku-np.co.jp/national/science_environmental/20261209000403) (13:46)
 
 These are distinct online publication outlets or distribution platforms, not independent reports. Web publication by a newspaper or broadcaster does not itself establish print publication or an on-air broadcast.
 
