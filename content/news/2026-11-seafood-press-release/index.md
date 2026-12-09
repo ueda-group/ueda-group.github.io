@@ -161,7 +161,7 @@ Kyodo News reported that the university had begun its combined quantum–superco
 - [Troy Technical — “SEAFOOD Platform: Osaka University’s Quantum-HPC Integration Timeline”](https://troy-technical.com/2026/11/15/seafood-platform-osaka-universitys-quantum-hpc-integration-timeline/)
 - [Tomorrow’s Tech Future — “Osaka’s SEAFOOD Links a Quantum Chip to Its Supercomputer”](https://tomorrowstechfuture.com/osaka-seafood-quantum-platform/)
 - [Mindplex — “Osaka team links quantum computers and a supercomputer in a first for Japan”](https://magazine.mindplex.ai/post/osaka-team-links-quantum-computers-and-a-supercomputer-in-a-first-for-japan)
-- [Quantum Unzipped — “University of Osaka Integrates Domestic Superconducting Quantum Processors with OCTOPUS Supercomputer via SEAFOOD Platform”](https://quantumunzipped.com/briefings/university-of-osaka-integrates-domestic-superconducting-quantum-processors-wit-2)
+- [Quantum Unzipped — “University of Osaka Integrates Domestic Superconducting Quantum Processors with OCTOPUS Supercomputer via SEAFOOD Platform”](https://quantumunzipped.com/briefings/university-of-osaka-integrates-domestic-superconducting-quantum-processors-wit-2); [related briefing based on The Quantum Insider](https://quantumunzipped.com/briefings/seafood-puts-octopus-and-quantum-computers-on-the-same-menu-2) (November 11, 2026)
 - [The Qubit Report — November 10, 2026 roundup](https://thequbitreport.com/uncategorized/2026/11/10/the-qubit-report-november-10-2026/)
 - [Quantum Brief — “University of Osaka launches SEAFOOD, a quantum–HPC platform linking its OCTOPUS supercomputer to Japanese-built quantum computers through OQTOPUS”](https://quantumbrief.ca/news/osaka-university-seafood-quantum-hpc-platform/)
 - [qputer.com — curated quantum-computing news](https://www.qputer.com/)
@@ -191,7 +191,7 @@ Kyodo News reported that the university had begun its combined quantum–superco
 
 - [Singularity Daily — Korean-language summary and commentary](https://singularitydaily.com/articles/japan-developed-quantum-computers-join-forces-with-a-supercomputer-at-the-university-of-osaka)
 - [Coreon Quantum Wire — Korean-language quantum news roundup](https://blog.coreon.build/blog/quantum-wire-2026-11-10/)
-- [Türkiye Kuantum Platformu — Turkish-language summary of the SEAFOOD announcement](https://kuantum.ssb.gov.tr/gelismeler/osaka-universitesinin-yerli-superiletken-kuantum-islemcileri-octopus-superbilgisayariyla-entegre-edildi) (November 14, 2026, as displayed on the article; cites Quantum Computing Report)
+- [Türkiye Kuantum Platformu — Turkish-language summary of the SEAFOOD announcement](https://kuantum.ssb.gov.tr/gelismeler/osaka-universitesinin-yerli-superiletken-kuantum-islemcileri-octopus-superbilgisayariyla-entegre-edildi) | [English edition](https://kuantum.ssb.gov.tr/en/developments/osaka-universitys-domestic-superconducting-quantum-processors-integrated-with-octopus-supercomputer) (the source citation is dated November 14, 2026; English page metadata gives December 7, 2026; both refer to Quantum Computing Report)
 - [DATACENTER NETWORK NEWS — “Univerzita v Ósace propojí superpočítač OCTOPUS s kvantovými procesory”](https://www.dc-nn.com/univerzita-v-osace-propoji-superpocitac-octopus-s-kvantovymi-procesory/) (December 8, 2026; Czech-language coverage based on Data Center Dynamics)
 - [QTC / 量科网](https://www.qtc.com.cn/flash/179444512644190.html) (November 12, 2026; Chinese-language news brief, public excerpt verified)
 
