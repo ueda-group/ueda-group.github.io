@@ -88,6 +88,13 @@ Kyodo News reported that the university had begun its combined quantum–superco
 - [Kyoto Shimbun Digital](https://www.kyoto-np.co.jp/articles/-/1841297) (13:46)
 - [Chugoku Shimbun Digital](https://www.chugoku-np.co.jp/articles/-/936964) (13:46; updated 15:00)
 - [Shikoku Shimbun](http://www.shikoku-np.co.jp/national/science_environmental/20261209000403) (13:46)
+- [Hokkaido Shimbun Digital](https://www.hokkaido-np.co.jp/article/1423588/) (13:52; updated 15:07)
+- [Fukushima Minpo Digital](https://www.minpo.jp/articles/-/294705) (13:46)
+- [Fukushima Minyu](https://www.minyu-net.com/newspack/detail/2026120901000728) (13:46 according to search listing)
+- [Sanin Chuo Shimpo Digital](https://www.sanin-chuo.co.jp/articles/-/1131287) (13:46 in article metadata; page displays 15:05)
+- [Saga Shimbun](https://www.saga-s.co.jp/articles/-/1846944) (13:46)
+- [Ryukyu Shimpo](https://ryukyushimpo.jp/kyodo/entry-5632563.html) (13:46; updated 15:31)
+- [Excite News](https://www.excite.co.jp/news/article/Kyodo_1503257101861355623/) (13:47; article title, description and Kyodo ID verified in page metadata)
 
 These are distinct online publication outlets or distribution platforms, not independent reports. Web publication by a newspaper or broadcaster does not itself establish print publication or an on-air broadcast.
 
@@ -120,4 +127,4 @@ These are distinct online publication outlets or distribution platforms, not ind
 - [DATACENTER NETWORK NEWS — “Univerzita v Ósace propojí superpočítač OCTOPUS s kvantovými procesory”](https://www.dc-nn.com/univerzita-v-osace-propoji-superpocitac-octopus-s-kvantovymi-procesory/) (December 8, 2026; Czech-language coverage based on Data Center Dynamics)
 - [Sutor Group — Daily Quantum Update](https://drbobsutor.substack.com/p/daily-quantum-update-for-wednesday-0c9) (November 18, 2026) and [Monthly Quantum Update Summary for November 2026: Japan](https://drbobsutor.substack.com/p/monthly-quantum-update-summary-for-d2c) (December 2, 2026 UTC; news roundups linking to the SDxCentral article)
 
-Coverage checked through the early evening of December 9, 2026 (JST). Except for the separately tracked Kyodo News coverage, near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
+Coverage checked through the evening of December 9, 2026 (JST). Except for the separately tracked Kyodo News coverage, near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
