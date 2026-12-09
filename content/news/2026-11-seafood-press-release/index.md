@@ -95,6 +95,10 @@ Kyodo News reported that the university had begun its combined quantum–superco
 - [Saga Shimbun](https://www.saga-s.co.jp/articles/-/1846944) (13:46)
 - [Ryukyu Shimpo](https://ryukyushimpo.jp/kyodo/entry-5632563.html) (13:46; updated 15:31)
 - [Excite News](https://www.excite.co.jp/news/article/Kyodo_1503257101861355623/) (13:47; article title, description and Kyodo ID verified in page metadata)
+- [Akita Sakigake Shimpo](https://www.sakigake.jp/news/article/20261209CO0060/) (13:46; updated 15:00)
+- [Chiba Nippo](https://www.chibanippo.co.jp/newspack/20261209/1703939) (14:59 according to search listing)
+- [Tokushima Shimbun Digital](https://www.topics.or.jp/articles/-/1538879) (13:46)
+- [Ehime Shimbun Online](https://www.ehime-np.co.jp/article/ky202611100509700010) (December 9; time not specified)
 
 These are distinct online publication outlets or distribution platforms, not independent reports. Web publication by a newspaper or broadcaster does not itself establish print publication or an on-air broadcast.
 
