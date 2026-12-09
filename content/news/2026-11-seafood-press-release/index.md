@@ -1,7 +1,7 @@
 ---
 title: "Press Release: UOsaka Launches the SEAFOOD Quantum–HPC Platform"
 date: 2026-11-09
-lastmod: 2026-12-09
+lastmod: 2026-12-10
 authors:
   - hiroshi-ueda
 summary: "The University of Osaka has announced SEAFOOD, a new platform integrating the OCTOPUS supercomputer with superconducting quantum computers operated by QIQB."
@@ -147,6 +147,16 @@ Kyodo News reported that the university had begun its combined quantum–superco
 
 {{< /coverage-list >}}
 
+### Newspaper Print Editions
+
+The following print-edition placements are documented by the publisher's dated morning-edition index and corresponding article page. Physical newspaper pages or facsimile images have not yet been inspected. These entries are counted separately from the web publication outlets above, not as additional outlets or independent reports.
+
+{{< coverage-list title="Documented print-edition placements" >}}
+
+- [Shikoku Shimbun — December 10, 2026, morning edition, p. 12 (Society)](https://www.shikoku-np.co.jp/dg/article.aspx?id=K2026121000000003400) — “量子計算機×スパコン　併用で研究開発加速　阪大が取り組み開始” (Quantum computer and supercomputer: Osaka University begins combined computing initiative to accelerate research and development); [publisher's dated page index](https://www.shikoku-np.co.jp/dg/list.aspx?dt=20261210&m=3). Public headline and lead verified; full article requires subscription.
+
+{{< /coverage-list >}}
+
 ### Additional Kyodo News Publication Candidates
 
 The following individual article URLs and matching headlines were found in public search indexes, but the article pages could not be retrieved directly. They are listed separately and are not included in the confirmed Kyodo outlet count above.
@@ -213,4 +223,4 @@ Publicly accessible versions of the Kyodo report often end after four paragraphs
 
 {{< /coverage-list >}}
 
-Coverage checked through late evening on December 9, 2026 (JST). Except for the separately tracked Kyodo News coverage, near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
+Coverage checked through early morning on December 10, 2026 (JST). Except for the separately tracked Kyodo News coverage, near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
