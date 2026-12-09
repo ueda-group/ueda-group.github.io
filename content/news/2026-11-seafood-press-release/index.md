@@ -72,7 +72,7 @@ Kyodo News reported that the university had begun its combined quantum–superco
 #### Hokkaido and Tohoku
 
 - [Hokkaido Shimbun Digital](https://www.hokkaido-np.co.jp/article/1423588/) (13:52; updated 15:07)
-- [To-o Nippo (Web To-o)](https://www.toonippo.co.jp/articles/-/2420694) (13:46 according to article metadata)
+- [To-o Nippo (Web To-o)](https://www.toonippo.co.jp/articles/-/2420694) | [linked detailed article](https://www.toonippo.co.jp/articles/-/2420692) (13:46 according to article metadata; detailed article requires reader membership, full text not verified)
 - [Daily Tohoku](https://www.daily-tohoku.news/archives/2026120901000727) (14:59)
 - [Iwate Nippo Online](https://www.iwate-np.co.jp/article/kyodo/2026/12/9/1663886) (December 9; time not specified)
 - [Kahoku Shimpo Online](https://kahoku.news/articles/knp2026120901000727.html) (13:46; updated 15:01)
@@ -85,7 +85,7 @@ Kyodo News reported that the university had begun its combined quantum–superco
 
 - [Jomo Shimbun](https://www.jomo-news.co.jp/articles/-/1083296) (13:46)
 - [Shimotsuke Shimbun Digital](https://www.shimotsuke.co.jp/articles/-/1474440) (13:46)
-- [Saitama Shimbun](https://www.saitama-np.co.jp/index.php/articles/226975) (13:46)
+- [Saitama Shimbun](https://www.saitama-np.co.jp/index.php/articles/226975) | [full public web version](https://www.saitama-np.co.jp/index.php/articles/226975/postDetail) (13:46; four-paragraph text)
 - [Chiba Nippo](https://www.chibanippo.co.jp/newspack/20261209/1703939) (14:59 according to search listing)
 - [Tokyo Shimbun Digital](https://www.tokyo-np.co.jp/article/533792) (15:00)
 
@@ -101,7 +101,7 @@ Kyodo News reported that the university had begun its combined quantum–superco
 
 #### Kinki
 
-- [Kyoto Shimbun Digital](https://www.kyoto-np.co.jp/articles/-/1841297) (13:46)
+- [Kyoto Shimbun Digital](https://www.kyoto-np.co.jp/articles/-/1841297) | [linked detailed article](https://www.kyoto-np.co.jp/articles/-/1841295) (13:46; detailed article requires account access, full text not verified)
 - [Kobe Shimbun NEXT](https://www.kobe-np.co.jp/news/zenkoku/compact/202612/0021118866.shtml) (13:50)
 - [Daily Sports Online](https://www.daily.co.jp/society/science/2026/12/09/0021118864.shtml) (13:50 according to article metadata)
 - [Nara Shimbun Digital](https://www.nara-np.co.jp/global/2026120901000727.html) (December 9; headline verified on article page, full text requires subscription; publication time not confirmed)
@@ -122,7 +122,7 @@ Kyodo News reported that the university had begun its combined quantum–superco
 #### Kyushu and Okinawa
 
 - [Nishinippon Shimbun](https://www.nishinippon.co.jp/item/1569668/) (13:46)
-- [Saga Shimbun](https://www.saga-s.co.jp/articles/-/1846944) (13:46)
+- [Saga Shimbun — short version](https://www.saga-s.co.jp/articles/-/1846944) | [extended version](https://www.saga-s.co.jp/articles/-/1846946) (both 13:46; extended article is publicly accessible and includes Hiroshi Ueda's comment on standardizing quantum–HPC integration)
 - [Kumamoto Nichinichi Shimbun](https://kumanichi.com/articles/2066695) (13:46 in the earlier news listing; article page displays 15:00)
 - [Oita Godo Shimbun Gate](https://www.oita-press.co.jp/1002000000/2026/12/09/NP2026120901000727) (13:54)
 - [Minami-Nippon Shimbun](https://373news.com/news/national/detail/2026120901000728/) (13:46)
@@ -170,7 +170,7 @@ The following individual article URLs and matching headlines were found in publi
 
 {{< /coverage-list >}}
 
-Publicly accessible versions of the Kyodo report often end after four paragraphs (444 Japanese characters excluding whitespace). Several subscription articles report a longer text of 540–549 characters, and indexed excerpts from Shizuoka Shimbun and Fukushima Minpo indicate a version with additional discussion of prospective research applications and a researcher comment. The full subscription-only texts and print editions have not been verified.
+Kyodo News article variants have now been verified directly in the two publicly accessible Saga Shimbun articles linked above: the common four-paragraph text contains 444 Japanese characters (excluding whitespace), whereas the extended text contains 540 characters, including 96 additional characters on prospective research applications and a comment by Hiroshi Ueda on standardizing quantum–HPC integration. Indexed excerpts from Shizuoka Shimbun and Fukushima Minpo are consistent with the extended version. Several subscription articles display similar full-text lengths, but their restricted contents and the text of the print editions have not been verified. Related versions from the same publisher are grouped as one web outlet.
 
 ### Secondary Coverage and Commentary
 
@@ -224,4 +224,4 @@ Publicly accessible versions of the Kyodo report often end after four paragraphs
 
 {{< /coverage-list >}}
 
-Coverage checked through early morning on December 10, 2026 (JST). Except for the separately tracked Kyodo News coverage, near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
+Coverage checked through the morning of December 10, 2026 (JST). Except for the separately tracked Kyodo News coverage, near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
