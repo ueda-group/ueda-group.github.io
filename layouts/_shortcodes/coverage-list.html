@@ -1,0 +1,12 @@
+{{- /* Render a closed, native disclosure. Count one top-level Markdown bullet per listed entry. */ -}}
+{{- $body := .Inner | strings.TrimSpace -}}
+{{- $count := len (findRE `(?m)^- \[` $body) -}}
+<details class="coverage-list">
+  <summary>
+    <span class="coverage-list-title">{{ .Get "title" }}</span>
+    <span class="coverage-list-count">({{ $count }})</span>
+  </summary>
+  <div class="coverage-list-body">
+    {{ $body | .Page.RenderString (dict "display" "block") }}
+  </div>
+</details>
