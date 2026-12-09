@@ -144,6 +144,9 @@ jobs:
           fi
         done
 
+    - name: Verify generated SEAFOOD coverage
+      run: python3 scripts/check_seafood_page.py --public-dir public
+
     - name: Upload artifact
       id: upload
       uses: actions/upload-pages-artifact@v4

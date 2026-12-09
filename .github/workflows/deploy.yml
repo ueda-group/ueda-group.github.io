@@ -64,6 +64,7 @@ jobs:
     if: needs.config.outputs.deploy-host == 'github-pages'
     # Grant GITHUB_TOKEN the permissions required to make a Pages deployment
     permissions:
+      contents: read # checkout the public-site verification script
       pages: write # to deploy to Pages
       id-token: write # to verify the deployment originates from an appropriate source
     # Deploy to the github-pages environment
@@ -72,6 +73,19 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-24.04
     steps:
+    - name: Checkout verification script
+      uses: actions/checkout@v6
+    - name: Report Pages publishing configuration
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: |
+        gh api "repos/${GITHUB_REPOSITORY}/pages" --jq '{build_type, source, status, cname, html_url}' || echo "::warning::Could not read Pages configuration"
     - name: Deploy to GitHub Pages
       id: deployment
       uses: actions/deploy-pages@v4
+    - name: Verify public site after deployment
+      env:
+        PAGES_URL: ${{ steps.deployment.outputs.page_url }}
+      run: |
+        test -n "$PAGES_URL"
+        python3 scripts/check_seafood_page.py --url "$PAGES_URL" --attempts 5
