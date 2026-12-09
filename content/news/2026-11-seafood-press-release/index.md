@@ -1,7 +1,7 @@
 ---
 title: "Press Release: UOsaka Launches the SEAFOOD Quantum–HPC Platform"
 date: 2026-11-09
-lastmod: 2026-12-08
+lastmod: 2026-12-09
 authors:
   - hiroshi-ueda
 summary: "The University of Osaka has announced SEAFOOD, a new platform integrating the OCTOPUS supercomputer with superconducting quantum computers operated by QIQB."
@@ -17,7 +17,7 @@ The University of Osaka has announced the launch of **SEAFOOD** (Supercomputing 
 
 SEAFOOD connects the **OCTOPUS** supercomputer operated by the D3 Center with superconducting quantum computers operated by QIQB through the open-source quantum cloud platform **OQTOPUS**. According to the university's announcement, this is the first integration in Japan of a domestically developed quantum computer and a supercomputer installed at the same university.
 
-The platform enables quantum and classical computations to be integrated within a single workflow. The November 9 press release announced that operations would begin in December 2026; no specific start date has been identified in subsequent public announcements as of December 8, 2026.
+The platform enables quantum and classical computations to be integrated within a single workflow. The November 9 press release announced that operations would begin in December 2026; no specific start date has been identified in subsequent public announcements as of December 9, 2026.
 
 SEAFOOD was developed based on collaborative research led by Susumu Date at the D3 Center and Hiroshi Ueda at QIQB, together with their colleagues. As a proof of concept, the team implemented a quantum-selected configuration interaction (QSCI) workflow combining quantum sampling with large-scale classical computation. In the reported demonstration, a four-hydrogen quantum-chemistry calculation was executed as an integrated workflow between OCTOPUS and QIQB's Urchin quantum computer, reproducing the corresponding classical reference result.
 
@@ -58,6 +58,7 @@ The FY2027 call included a **Special Project for Joint Research with QIQB**. The
 - [Quantum Computing Report — “University of Osaka Integrates Domestic Superconducting Quantum Processors with OCTOPUS Supercomputer via SEAFOOD Platform”](https://quantumcomputingreport.com/university-of-osaka-integrates-domestic-superconducting-quantum-processors-with-octopus-supercomputer-via-seafood-platform/)
 - [HPCwire — “University of Osaka Links OCTOPUS Supercomputer to Quantum Computers with SEAFOOD”](https://www.hpcwire.com/off-the-wire/university-of-osaka-links-octopus-supercomputer-to-quantum-computers-with-seafood/)
 - [Data Center Dynamics — “University of Osaka launches SEAFOOD platform to link Octopus supercomputer with quantum processors”](https://www.datacenterdynamics.com/en/news/university-of-osaka-launches-seafood-platform-to-link-octopus-supercomputer-with-quantum-processors/)
+- [SDxCentral — “University of Osaka launches SEAFOOD platform to link Octopus supercomputer with quantum processors”](https://www.sdxcentral.com/news/university-of-osaka-launches-seafood-platform-to-link-octopus-supercomputer-with-quantum-processors/) (November 18, 2026; related coverage by the same journalist as Data Center Dynamics)
 - [Data Center Café — Japanese-language republication of the Data Center Dynamics coverage](https://cafe-dc.com/hpc/university-of-osaka-launches-seafood-platform-to-link-octopus-supercomputer/)
 - [Quantum Zeitgeist — “The University of Osaka’s D3 Center and Quantum Information”](https://quantumzeitgeist.com/seafood-osaka-university-quantum-information-d3/)
 - [blueqat news — Japanese-language coverage](https://news.blueqat.app/post/3730)
@@ -76,7 +77,8 @@ The FY2027 call included a **Special Project for Joint Research with QIQB**. The
 - [AISeng Tech — Quantum Brief, November 11, 2026](https://aisengtech.com/quantum-brief-2026-11-11/)
 - [Kurokawa Corporate Advisory — Japanese-language overview of quantum software and hybrid computing](https://kurporateadvisory.jp/articles/tech/quantum_startups_SW.html) (publication/update date not specified)
 - [Qiskit Fall Fest Malaysia — Quantum Weekly, November 16, 2026](https://qiskitfallfestmalaysia.site/news/quantum-weekly-2026-11-16) (community news roundup)
-- [Türkiye Kuantum Platformu — Turkish-language summary of the SEAFOOD announcement](https://kuantum.ssb.gov.tr/gelismeler/osaka-universitesinin-yerli-superiletken-kuantum-islemcileri-octopus-superbilgisayariyla-entegre-edildi) (November 30, 2026; cites Quantum Computing Report)
+- [Türkiye Kuantum Platformu — Turkish-language summary of the SEAFOOD announcement](https://kuantum.ssb.gov.tr/gelismeler/osaka-universitesinin-yerli-superiletken-kuantum-islemcileri-octopus-superbilgisayariyla-entegre-edildi) (November 14, 2026, as displayed on the article; cites Quantum Computing Report)
 - [DATACENTER NETWORK NEWS — “Univerzita v Ósace propojí superpočítač OCTOPUS s kvantovými procesory”](https://www.dc-nn.com/univerzita-v-osace-propoji-superpocitac-octopus-s-kvantovymi-procesory/) (December 8, 2026; Czech-language coverage based on Data Center Dynamics)
+- [Sutor Group — Daily Quantum Update](https://drbobsutor.substack.com/p/daily-quantum-update-for-wednesday-0c9) (November 18, 2026) and [Monthly Quantum Update Summary for November 2026: Japan](https://drbobsutor.substack.com/p/monthly-quantum-update-summary-for-d2c) (December 2, 2026 UTC; news roundups linking to the SDxCentral article)
 
-Coverage checked through December 8, 2026. Near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
+Coverage checked through December 9, 2026. Near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
