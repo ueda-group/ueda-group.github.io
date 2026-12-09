@@ -78,7 +78,7 @@ Kyodo News reported that the university had begun its combined quantum–superco
 - [Kahoku Shimpo Online](https://kahoku.news/articles/knp2026120901000727.html) (13:46; updated 15:01)
 - [Akita Sakigake Shimpo](https://www.sakigake.jp/news/article/20261209CO0060/) (13:46; updated 15:00)
 - [Yamagata Shimbun](https://www.yamagata-np.jp/news_core/index_pr.php?kate=Science_Environment_Health&no=2026120901000728) (13:46)
-- [Fukushima Minpo Digital](https://www.minpo.jp/articles/-/294705) (13:46)
+- [Fukushima Minpo Digital](https://www.minpo.jp/articles/-/294705) (13:46); public search index also shows the beginning of a comment by Hiroshi Ueda
 - [Fukushima Minyu](https://www.minyu-net.com/newspack/detail/2026120901000728) (13:46 according to search listing)
 
 #### Kanto
@@ -147,6 +147,20 @@ Kyodo News reported that the university had begun its combined quantum–superco
 
 {{< /coverage-list >}}
 
+### Additional Kyodo News Publication Candidates
+
+The following individual article URLs and matching headlines were found in public search indexes, but the article pages could not be retrieved directly. They are listed separately and are not included in the confirmed Kyodo outlet count above.
+
+{{< coverage-list title="Search-index-only newspaper candidates" >}}
+
+- [Kanagawa Shimbun (Kanaloco)](https://www.kanaloco.jp/news/culture/bunka/article-1327287.html) (December 9, 13:46 according to the search index; direct retrieval timed out)
+- [Shizuoka Shimbun DIGITAL](https://news.at-s.com/article/2116196) (December 9, 13:46 according to the search index; indexed excerpt includes a comment by Hiroshi Ueda on the goal of standardizing quantum–HPC integration; direct retrieval unavailable)
+- [Kochi Shimbun](https://www.kochinews.co.jp/article/detail/1073870?n=1&e=1034382) (December 9 according to the search index; matching headline and lead, direct retrieval unavailable)
+
+{{< /coverage-list >}}
+
+Publicly accessible versions of the Kyodo report often end after four paragraphs (444 Japanese characters excluding whitespace). Several subscription articles report a longer text of 540–549 characters, and indexed excerpts from Shizuoka Shimbun and Fukushima Minpo indicate a version with additional discussion of prospective research applications and a researcher comment. The full subscription-only texts and print editions have not been verified.
+
 ### Secondary Coverage and Commentary
 
 {{< coverage-list title="English-language coverage and commentary" >}}
@@ -199,4 +213,4 @@ Kyodo News reported that the university had begun its combined quantum–superco
 
 {{< /coverage-list >}}
 
-Coverage checked through the evening of December 9, 2026 (JST). Except for the separately tracked Kyodo News coverage, near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
+Coverage checked through late evening on December 9, 2026 (JST). Except for the separately tracked Kyodo News coverage, near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
