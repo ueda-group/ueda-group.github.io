@@ -138,6 +138,7 @@ Kyodo News reported that the university had begun its combined quantum–superco
 - [Livedoor News](https://news.livedoor.com/article/detail/33018720/) (13:46)
 - [Infoseek News](https://news.infoseek.co.jp/article/kyodo_1503257101861355623/) (13:46)
 - [Excite News](https://www.excite.co.jp/news/article/Kyodo_1503257101861355623/) (13:47; article title, description and Kyodo ID verified in page metadata)
+- [dmenu News (NTT DOCOMO)](https://topics.smt.docomo.ne.jp/article/kyodo_nor/world/kyodo_nor-2026120901000728) (article page displays 15:00 on December 9; Kyodo attribution and full four-paragraph text verified)
 
 {{< /coverage-list >}}
 
@@ -167,6 +168,12 @@ The following individual article URLs and matching headlines were found in publi
 - [Kanagawa Shimbun (Kanaloco)](https://www.kanaloco.jp/news/culture/bunka/article-1327287.html) (December 9, 13:46 according to the search index; direct retrieval timed out)
 - [Shizuoka Shimbun DIGITAL](https://news.at-s.com/article/2116196) (December 9, 13:46 according to the search index; indexed excerpt includes a comment by Hiroshi Ueda on the goal of standardizing quantum–HPC integration; direct retrieval unavailable)
 - [Kochi Shimbun](https://www.kochinews.co.jp/article/detail/1073870?n=1&e=1034382) (December 9 according to the search index; matching headline and lead, direct retrieval unavailable)
+
+{{< /coverage-list >}}
+
+{{< coverage-list title="Search-index-only news portal candidates" >}}
+
+- [MSN Japan](https://msn.com/ja-jp/news/other/%E9%98%AA%E5%A4%A7-%E9%87%8F%E5%AD%90%E8%A8%88%E7%AE%97%E6%A9%9F%E3%81%A8%E3%82%B9%E3%83%91%E3%82%B3%E3%83%B3%E9%80%A3%E6%90%BA-%E4%B8%A1%E8%80%85%E3%81%AE%E5%BC%B7%E3%81%BF%E7%94%9F%E3%81%8B%E3%81%97%E7%A0%94%E7%A9%B6%E5%8A%A0%E9%80%9F/ar-AA2jaGeS) (matching headline and December 9, approximately 13:46 JST, in the public search index; direct retrieval unavailable, article text and publisher attribution not independently verified)
 
 {{< /coverage-list >}}
 
@@ -224,4 +231,4 @@ Kyodo News article variants have now been verified directly in the two publicly 
 
 {{< /coverage-list >}}
 
-Coverage checked through the morning of December 10, 2026 (JST). Except for the separately tracked Kyodo News coverage, near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
+Coverage checked through the 09:00 hour on December 10, 2026 (JST). Except for the separately tracked Kyodo News coverage, near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
