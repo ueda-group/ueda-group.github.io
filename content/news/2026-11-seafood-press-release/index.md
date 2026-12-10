@@ -208,6 +208,8 @@ Kyodo News article variants have now been verified directly in the two publicly 
 - [BeyondLEO](https://beyondleo.com/reports/University_of_Osaka_links_its_supercomputer_to_home_built_quantum_computers_999.html) (November 11, 2026; English-language summary; original university release dated November 9)
 - [QuantumNews.in](https://quantumnews.in/article/quantum-computing/university-osaka-integrates-domestic-superconducting-quantum-processors-octopus-supercomputer-via-seafood-platform) (November 14, 2026; republication of Quantum Computing Report with an AI audio-summary feature, not a verified broadcast)
 
+- [Rosetta Quantum — “How many supercomputing centers have a quantum computer installed?”](https://rosettaquantum.com/blog/how-many-supercomputing-centers-have-a-quantum-computer-installed-en/) | [Spanish edition](https://rosettaquantum.com/blog/how-many-supercomputing-centers-have-a-quantum-computer-installed-es/) (November 23, 2026; comparative survey listing Osaka's D3 Center and SEAFOOD among 15 HPC centers, citing Quantum Computing Report. The survey's classification does not independently establish that SEAFOOD was operational in November; public reports place the start of operations in December.)
+
 {{< /coverage-list >}}
 
 {{< coverage-list title="Japanese-language coverage and commentary" >}}
@@ -232,4 +234,4 @@ Kyodo News article variants have now been verified directly in the two publicly 
 
 {{< /coverage-list >}}
 
-Coverage checked through the 14:00 hour on December 10, 2026 (JST). Except for the separately tracked Kyodo News coverage, near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
+Coverage checked through the 16:00 hour on December 10, 2026 (JST). Except for the separately tracked Kyodo News coverage, near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
