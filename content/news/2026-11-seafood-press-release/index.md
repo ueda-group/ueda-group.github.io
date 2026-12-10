@@ -40,7 +40,7 @@ Select a category below to expand its source list. Counts represent listed entri
 - [D3 Center High Performance Computing System — English](https://www.hpc.cmc.osaka-u.ac.jp/en/news/20261119/)
 - [Date Laboratory, D3 Center, The University of Osaka — Japanese](https://www.ais.d3c.osaka-u.ac.jp/20261109-hpcqc-int-pressrelease/) | [English](https://www.ais.d3c.osaka-u.ac.jp/en/20261109-hpcqc-int-pressrelease/)
 - [Quantum Software Research Hub (QSRH) — Japanese](https://qsrh.jp/news/%E3%80%90%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E3%80%91%EF%BC%BC%E3%82%B9%E3%83%91%E3%82%B3%E3%83%B3x%E9%87%8F%E5%AD%90%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC/) | [English](https://qsrh.jp/en/news/press-releasejapan-developed-quantum-computers-join-forces-with-a-supercomputer-at-the-university-of-osaka-a-first-in-japan/) (English version posted November 10, 2026)
-- [Q-Portal, RIKEN](https://q-portal.riken.jp/topics?lang=ja)
+- [Q-Portal, RIKEN — SEAFOOD topic](https://q-portal.riken.jp/topic_detail?topic_id=T20260648) (December 10, 2026; the topic describes operations as having begun in December and links to the November 9 QIQB release)
 - [Quantum Technology Innovation Hubs (QIH), RIKEN — Japanese topics archive](https://qih.riken.jp/archive.html) (November 9, 2026; links to the QIQB release)
 - [SIP3 Quantum, National Institutes for Quantum Science and Technology (QST)](https://www.qst.go.jp/site/sip3/)
 - [Japan Science and Technology Agency (JST) — Q-LEAP, Quantum Information Processing Technology press announcements](https://www.jst.go.jp/stpp/q-leap/joho/press.html) (November 9, 2026)
@@ -232,4 +232,4 @@ Kyodo News article variants have now been verified directly in the two publicly 
 
 {{< /coverage-list >}}
 
-Coverage checked through the 12:00 hour on December 10, 2026 (JST). Except for the separately tracked Kyodo News coverage, near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
+Coverage checked through the 13:00 hour on December 10, 2026 (JST). Except for the separately tracked Kyodo News coverage, near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
