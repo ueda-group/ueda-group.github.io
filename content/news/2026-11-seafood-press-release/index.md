@@ -227,6 +227,7 @@ Kyodo News article variants have now been verified directly in the two publicly 
 
 - [Mediment News (메디먼트뉴스) — Korean-language report on the SEAFOOD platform](http://www.mmnews.co.kr/news/articleView.html?idxno=59339) (November 11, 2026; covers the hybrid workflow, four-hydrogen demonstration and planned trial access)
 - [Singularity Daily — Korean-language summary and commentary](https://singularitydaily.com/articles/japan-developed-quantum-computers-join-forces-with-a-supercomputer-at-the-university-of-osaka)
+- [QPX Quantum (큐피엑스 양자) — Korean-language SEAFOOD article](https://qpx.kr/quantum/news/%EC%98%A4%EC%82%AC%EC%B9%B4%EB%8C%80%ED%95%99%EA%B5%90-%EC%B4%88%EC%A0%84%EB%8F%84-%EC%96%91%EC%9E%90%ED%94%84%EB%A1%9C%EC%84%B8%EC%84%9C-%EC%8A%88%ED%8D%BC%EC%BB%B4%ED%93%A8%ED%84%B0-%EC%97%B0%EB%8F%99-seafood-%ED%94%8C%EB%9E%AB%ED%8F%BC-2026%EB%85%84-12%EC%9B%94-ed90b8) (article dated November 14, 2026; editorial summary based on Quantum Computing Report, explicitly names Susumu Date and Hiroshi Ueda as the project leads. Not independent reporting.)
 - [Coreon Quantum Wire — Korean-language quantum news roundup](https://blog.coreon.build/blog/quantum-wire-2026-11-10/)
 - [Türkiye Kuantum Platformu — Turkish-language summary of the SEAFOOD announcement](https://kuantum.ssb.gov.tr/gelismeler/osaka-universitesinin-yerli-superiletken-kuantum-islemcileri-octopus-superbilgisayariyla-entegre-edildi) | [English edition](https://kuantum.ssb.gov.tr/en/developments/osaka-universitys-domestic-superconducting-quantum-processors-integrated-with-octopus-supercomputer) (the source citation is dated November 14, 2026; English page metadata gives December 7, 2026; both refer to Quantum Computing Report)
 - [DATACENTER NETWORK NEWS — “Univerzita v Ósace propojí superpočítač OCTOPUS s kvantovými procesory”](https://www.dc-nn.com/univerzita-v-osace-propoji-superpocitac-octopus-s-kvantovymi-procesory/) (December 8, 2026; Czech-language coverage based on Data Center Dynamics)
@@ -234,4 +235,4 @@ Kyodo News article variants have now been verified directly in the two publicly 
 
 {{< /coverage-list >}}
 
-Coverage checked through the 16:00 hour on December 10, 2026 (JST). Except for the separately tracked Kyodo News coverage, near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
+Coverage checked through the 19:00 hour on December 10, 2026 (JST). Except for the separately tracked Kyodo News coverage, near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
