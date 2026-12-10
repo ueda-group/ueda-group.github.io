@@ -1,7 +1,7 @@
 ---
 title: "Press Release: UOsaka Launches the SEAFOOD Quantum–HPC Platform"
 date: 2026-11-09
-lastmod: 2026-12-10
+lastmod: 2026-12-11
 authors:
   - hiroshi-ueda
 summary: "The University of Osaka has announced SEAFOOD, a new platform integrating the OCTOPUS supercomputer with superconducting quantum computers operated by QIQB."
@@ -123,6 +123,7 @@ Kyodo News reported that the university had begun its combined quantum–superco
 
 - [Nishinippon Shimbun](https://www.nishinippon.co.jp/item/1569668/) (13:46)
 - [Saga Shimbun — short version](https://www.saga-s.co.jp/articles/-/1846944) | [extended version](https://www.saga-s.co.jp/articles/-/1846946) (both 13:46; extended article is publicly accessible and includes Hiroshi Ueda's comment on standardizing quantum–HPC integration)
+- [Nagasaki Shimbun](https://www.nagasaki-np.co.jp/kijis/?kijiid=6751ada7dcaf4385b1fb471f3c735f9c) (December 9, 15:00; Kyodo attribution and full four-paragraph short version verified)
 - [Kumamoto Nichinichi Shimbun](https://kumanichi.com/articles/2066695) (13:46 in the earlier news listing; article page displays 15:00)
 - [Oita Godo Shimbun Gate](https://www.oita-press.co.jp/1002000000/2026/12/09/NP2026120901000727) (13:54)
 - [Minami-Nippon Shimbun](https://373news.com/news/national/detail/2026120901000728/) (13:46)
@@ -235,4 +236,4 @@ Kyodo News article variants have now been verified directly in the two publicly 
 
 {{< /coverage-list >}}
 
-Coverage checked through the 19:00 hour on December 10, 2026 (JST). Except for the separately tracked Kyodo News coverage, near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
+Coverage checked through the 08:00 hour on December 11, 2026 (JST). Except for the separately tracked Kyodo News coverage, near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
