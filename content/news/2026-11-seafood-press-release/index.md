@@ -149,6 +149,16 @@ Kyodo News reported that the university had begun its combined quantum–superco
 
 {{< /coverage-list >}}
 
+### Related Newspaper Coverage
+
+The following publisher's article page has been verified directly. The matching lead is consistent with the Kyodo report, but the agency credit has not been verified; this entry is not counted as a confirmed Kyodo outlet.
+
+{{< coverage-list title="Related newspaper coverage" >}}
+
+- [Chubu Keizai Shimbun (Chukei Online)](https://chukei-online.com/article/OK0002612100f0105) — “量子計算機とスパコン連携　阪大、強み生かし研究加速” (December 10, 2026, 05:00; matching lead, 545 characters, and a print-image option on the publisher's page. Full text requires subscription; agency credit, print placement, edition, page and Hiroshi Ueda's comment remain unverified.)
+
+{{< /coverage-list >}}
+
 ### Newspaper Print Editions
 
 The following print-edition placements are documented by a publisher's dated morning-edition index or a newspaper clipping supplied to the group. The evidence and any unresolved issue date or page details are identified for each entry. These entries are counted separately from the web publication outlets above, not as additional outlets or independent reports.
@@ -179,7 +189,7 @@ The following individual article URLs and matching headlines were found in publi
 
 {{< /coverage-list >}}
 
-Kyodo News article variants have now been verified directly in the two publicly accessible Saga Shimbun articles linked above: the common four-paragraph text contains 444 Japanese characters (excluding whitespace), whereas the extended text contains 540 characters, including 96 additional characters on prospective research applications and a comment by Hiroshi Ueda on standardizing quantum–HPC integration. Indexed excerpts from Shizuoka Shimbun and Fukushima Minpo are consistent with the extended version. The public Ehime Shimbun page displays the complete 444-character short text and explicitly reports 96 characters remaining (540 in total), exactly matching the difference between the two Saga Shimbun variants. Daily Tohoku and Niigata Nippo also display a total of 540 characters; Fukushima Minpo, Kitanippon Shimbun and Sanin Chuo Shimpo display 545. The Nara Shimbun page reports 549 characters remaining with no body text displayed; Nihonkai Shimbun, Nishinippon Shimbun and Tokushima Shimbun show excerpts and remaining counts consistent with approximately 540–545 characters in total. Differences in counting whitespace and paragraph breaks may account for the small variation. These observations make the extended version plausible, but do not independently verify the restricted comment. The linked detailed editions of To-o Nippo and Kyoto Shimbun are additional candidates. The Kobe Shimbun clipping establishes that a newspaper can publish the extended version in print while its public web article uses the shorter version. The restricted web text of other candidates and the full Shikoku Shimbun print text remain unverified. URL identifiers alone do not establish which variant is present. Related versions from the same publisher are grouped as one web outlet.
+Kyodo News article variants have now been verified directly in the two publicly accessible Saga Shimbun articles linked above: the common four-paragraph text contains 444 Japanese characters (excluding whitespace), whereas the extended text contains 540 characters, including 96 additional characters on prospective research applications and a comment by Hiroshi Ueda on standardizing quantum–HPC integration. Indexed excerpts from Shizuoka Shimbun and Fukushima Minpo are consistent with the extended version. The public Ehime Shimbun page displays the complete 444-character short text and explicitly reports 96 characters remaining (540 in total), exactly matching the difference between the two Saga Shimbun variants. Daily Tohoku and Niigata Nippo also display a total of 540 characters; Fukushima Minpo, Kitanippon Shimbun and Sanin Chuo Shimpo display 545. The Nara Shimbun page reports 549 characters remaining with no body text displayed; Nihonkai Shimbun, Nishinippon Shimbun and Tokushima Shimbun show excerpts and remaining counts consistent with approximately 540–545 characters in total. Differences in counting whitespace and paragraph breaks may account for the small variation. These observations make the extended version plausible, but do not independently verify the restricted comment. The linked detailed editions of To-o Nippo and Kyoto Shimbun are additional candidates. The Kobe Shimbun clipping establishes that a newspaper can publish the extended version in print while its public web article uses the shorter version. Chubu Keizai Shimbun also displays a total of 545 characters and a matching lead; its agency attribution and the comment have not been independently verified. The restricted web text of other candidates and the full Shikoku Shimbun print text remain unverified. URL identifiers alone do not establish which variant is present. Related versions from the same publisher are grouped as one web outlet.
 
 ### Secondary Coverage and Commentary
 
@@ -189,6 +199,7 @@ Kyodo News article variants have now been verified directly in the two publicly 
 - [Quantum Computing Report — “University of Osaka Integrates Domestic Superconducting Quantum Processors with OCTOPUS Supercomputer via SEAFOOD Platform”](https://quantumcomputingreport.com/university-of-osaka-integrates-domestic-superconducting-quantum-processors-with-octopus-supercomputer-via-seafood-platform/)
 - [HPCwire — “University of Osaka Links OCTOPUS Supercomputer to Quantum Computers with SEAFOOD”](https://www.hpcwire.com/off-the-wire/university-of-osaka-links-octopus-supercomputer-to-quantum-computers-with-seafood/)
 - [Data Center Dynamics — “University of Osaka launches SEAFOOD platform to link Octopus supercomputer with quantum processors”](https://www.datacenterdynamics.com/en/news/university-of-osaka-launches-seafood-platform-to-link-octopus-supercomputer-with-quantum-processors/)
+- [The Daily Flop — HPC news roundup](https://thedailyflop.com/press) (November 17, 2026; short summary linking to Data Center Dynamics, not independent reporting)
 - [SDxCentral — “University of Osaka launches SEAFOOD platform to link Octopus supercomputer with quantum processors”](https://www.sdxcentral.com/news/university-of-osaka-launches-seafood-platform-to-link-octopus-supercomputer-with-quantum-processors/) (November 18, 2026; related coverage by the same journalist as Data Center Dynamics)
 - [Quantum Zeitgeist — “The University of Osaka’s D3 Center and Quantum Information”](https://quantumzeitgeist.com/seafood-osaka-university-quantum-information-d3/)
 - [Science Report — “Osaka Connects OCTOPUS With Domestic Quantum Processors”](https://science.report/discover/osaka-connects-octopus-with-domestic-quantum-processors-120117/)
@@ -236,4 +247,4 @@ Kyodo News article variants have now been verified directly in the two publicly 
 
 {{< /coverage-list >}}
 
-Coverage checked through the 08:00 hour on December 11, 2026 (JST). Except for the separately tracked Kyodo News coverage, near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
+Coverage checked through approximately noon on December 11, 2026 (JST). Except for the separately tracked Kyodo News coverage, near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
