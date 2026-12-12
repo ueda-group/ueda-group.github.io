@@ -1,7 +1,7 @@
 ---
 title: "Press Release: UOsaka Launches the SEAFOOD Quantum–HPC Platform"
 date: 2026-11-09
-lastmod: 2026-12-11
+lastmod: 2026-12-13
 authors:
   - hiroshi-ueda
 summary: "The University of Osaka has announced SEAFOOD, a new platform integrating the OCTOPUS supercomputer with superconducting quantum computers operated by QIQB."
@@ -34,6 +34,7 @@ Select a category below to expand its source list. Counts represent listed entri
 {{< coverage-list title="Institutional announcements" >}}
 
 - [Center for Quantum Information and Quantum Biology (QIQB), The University of Osaka — Japanese](https://qiqb.osaka-u.ac.jp/newstopics/pr20261109)
+- [QIQB, The University of Osaka — media coverage announcement](https://qiqb.osaka-u.ac.jp/newstopics/news20261209) (dated December 9, 2026; official notice linking the Kyodo News report on 47NEWS, not a separate media report)
 - [Center for Quantum Information and Quantum Biology (QIQB), The University of Osaka — English](https://qiqb.osaka-u.ac.jp/en/newstopics/pr20261109)
 - [D3 Center, The University of Osaka](https://www.d3c.osaka-u.ac.jp/2026/11/public-20281109/)
 - [D3 Center High Performance Computing System — Japanese](https://www.hpc.cmc.osaka-u.ac.jp/news/20261119/)
@@ -200,6 +201,7 @@ Kyodo News article variants have now been verified directly in the two publicly 
 - [HPCwire — “University of Osaka Links OCTOPUS Supercomputer to Quantum Computers with SEAFOOD”](https://www.hpcwire.com/off-the-wire/university-of-osaka-links-octopus-supercomputer-to-quantum-computers-with-seafood/)
 - [Data Center Dynamics — “University of Osaka launches SEAFOOD platform to link Octopus supercomputer with quantum processors”](https://www.datacenterdynamics.com/en/news/university-of-osaka-launches-seafood-platform-to-link-octopus-supercomputer-with-quantum-processors/)
 - [The Daily Flop — HPC news roundup](https://thedailyflop.com/press) (November 17, 2026; short summary linking to Data Center Dynamics, not independent reporting)
+- [CONNECTCX — “University of Osaka Bridges Supercomputing and Quantum Technology Through SEAFOOD Innovation”](https://connectcx.ai/university-of-osaka-bridges-supercomputing-and-quantum-technology-through-seafood-innovation/) (November 25, 2026; editorial overview of SEAFOOD, OQTOPUS and QSCI. The article contains inaccurate expansions of SEC and TISI and unsupported descriptions of their roles; consult the official university release for technical and partner details. Not counted as independent reporting.)
 - [SDxCentral — “University of Osaka launches SEAFOOD platform to link Octopus supercomputer with quantum processors”](https://www.sdxcentral.com/news/university-of-osaka-launches-seafood-platform-to-link-octopus-supercomputer-with-quantum-processors/) (November 18, 2026; related coverage by the same journalist as Data Center Dynamics)
 - [Quantum Zeitgeist — “The University of Osaka’s D3 Center and Quantum Information”](https://quantumzeitgeist.com/seafood-osaka-university-quantum-information-d3/)
 - [Science Report — “Osaka Connects OCTOPUS With Domestic Quantum Processors”](https://science.report/discover/osaka-connects-octopus-with-domestic-quantum-processors-120117/)
@@ -247,4 +249,4 @@ Kyodo News article variants have now been verified directly in the two publicly 
 
 {{< /coverage-list >}}
 
-Coverage checked through approximately noon on December 11, 2026 (JST). Except for the separately tracked Kyodo News coverage, near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
+Coverage checked through approximately 07:00 on December 13, 2026 (JST). Except for the separately tracked Kyodo News coverage, near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
