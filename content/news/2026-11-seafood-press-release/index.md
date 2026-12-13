@@ -179,7 +179,7 @@ The following individual article URLs and matching headlines were found in publi
 
 - [Yamanashi Nichinichi Shimbun (Sannichi Eye)](https://www.sannichi.co.jp/article/2026/12/09/80738732) (December 9, 13:46 according to the search index; matching individual article headline and related-news listing; direct retrieval unavailable)
 - [Kanagawa Shimbun (Kanaloco)](https://www.kanaloco.jp/news/culture/bunka/article-1327287.html) (December 9, 13:46 according to the search index; direct retrieval timed out)
-- [Shizuoka Shimbun DIGITAL](https://news.at-s.com/article/2116196) (December 9, 13:46 according to the search index; indexed excerpt includes a comment by Hiroshi Ueda on the goal of standardizing quantum–HPC integration; direct retrieval unavailable)
+- [Shizuoka Shimbun DIGITAL](https://news.at-s.com/article/2116196) (December 9, 13:46 according to the search index; indexed excerpt includes the complete sentence quoting Hiroshi Ueda on the goal of standardizing quantum–HPC integration, matching the publicly verified Saga Shimbun extended version; direct retrieval unavailable)
 - [Kochi Shimbun](https://www.kochinews.co.jp/article/detail/1073870?n=1&e=1034382) (December 9 according to the search index; matching headline and lead, direct retrieval unavailable)
 
 {{< /coverage-list >}}
@@ -246,7 +246,9 @@ Kyodo News article variants have now been verified directly in the two publicly 
 - [Türkiye Kuantum Platformu — Turkish-language summary of the SEAFOOD announcement](https://kuantum.ssb.gov.tr/gelismeler/osaka-universitesinin-yerli-superiletken-kuantum-islemcileri-octopus-superbilgisayariyla-entegre-edildi) | [English edition](https://kuantum.ssb.gov.tr/en/developments/osaka-universitys-domestic-superconducting-quantum-processors-integrated-with-octopus-supercomputer) (the source citation is dated November 14, 2026; English page metadata gives December 7, 2026; both refer to Quantum Computing Report)
 - [DATACENTER NETWORK NEWS — “Univerzita v Ósace propojí superpočítač OCTOPUS s kvantovými procesory”](https://www.dc-nn.com/univerzita-v-osace-propoji-superpocitac-octopus-s-kvantovymi-procesory/) (December 8, 2026; Czech-language coverage based on Data Center Dynamics)
 - [QTC / 量科网](https://www.qtc.com.cn/flash/179444512644190.html) (November 12, 2026; Chinese-language news brief, public excerpt verified)
+- [QUANTUMCHINA (光子盒) — weekly quantum news roundup on Tencent News](https://news.qq.com/rain/a/20261114A0CUSY00) (November 14, 2026; Chinese-language summary of SEAFOOD, explicitly names Susumu Date and Hiroshi Ueda, describes the QSCI demonstration, and cites the D3 Center's English press release. Secondary coverage, not independent reporting.)
+- [IDC Toutiao (IDC头条) — “大阪大学启动SEAFOOD平台，连接OCTOPUS超算与量子处理器”](https://idctoutiao.com/i/20748.html) (November 18, 2026, China Standard Time; November 17 UTC; Chinese-language summary citing Data Center Dynamics, covering the platform, hardware, trial access and funding. Secondary coverage, not independent reporting.)
 
 {{< /coverage-list >}}
 
-Coverage checked through approximately 07:00 on December 13, 2026 (JST). Except for the separately tracked Kyodo News coverage, near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
+Coverage checked through approximately 15:15 on December 13, 2026 (JST). Except for the separately tracked Kyodo News coverage, near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
