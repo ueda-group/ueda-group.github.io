@@ -87,7 +87,7 @@ def main():
     group.add_argument("--url")
     ap.add_argument("--attempts", type=int, default=1)
     args = ap.parse_args()
-    expected = [(title, len(re.findall(r"^- \[", body, re.M)))
+    expected = [(title, len(re.findall(r"^-[ \t]+[^ \t\r\n]", body, re.M)))
                 for title, body in PANEL.findall(SOURCE.read_text(encoding="utf-8"))]
     require(bool(expected), "No coverage panels found in Markdown")
     if args.public_dir is not None:
