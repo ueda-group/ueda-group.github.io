@@ -1,7 +1,7 @@
 ---
 title: "Press Release: UOsaka Launches the SEAFOOD Quantum–HPC Platform"
 date: 2026-11-09
-lastmod: 2026-12-14
+lastmod: 2026-12-15
 authors:
   - hiroshi-ueda
 summary: "The University of Osaka has announced SEAFOOD, a new platform integrating the OCTOPUS supercomputer with superconducting quantum computers operated by QIQB."
@@ -42,7 +42,7 @@ Select a category below to expand its source list. Counts represent listed entri
 - [Date Laboratory, D3 Center, The University of Osaka — Japanese](https://www.ais.d3c.osaka-u.ac.jp/20261109-hpcqc-int-pressrelease/) | [English](https://www.ais.d3c.osaka-u.ac.jp/en/20261109-hpcqc-int-pressrelease/)
 - [Quantum Software Research Hub (QSRH) — Japanese](https://qsrh.jp/news/%E3%80%90%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E3%80%91%EF%BC%BC%E3%82%B9%E3%83%91%E3%82%B3%E3%83%B3x%E9%87%8F%E5%AD%90%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC/) | [English](https://qsrh.jp/en/news/press-releasejapan-developed-quantum-computers-join-forces-with-a-supercomputer-at-the-university-of-osaka-a-first-in-japan/) (English version posted November 10, 2026)
 - [Q-Portal, RIKEN — SEAFOOD topic](https://q-portal.riken.jp/topic_detail?topic_id=T20260648) (December 10, 2026; the topic describes operations as having begun in December and links to the November 9 QIQB release)
-- [Quantum Technology Innovation Hubs (QIH), RIKEN — Japanese topics archive](https://qih.riken.jp/archive.html) (November 9, 2026; links to the QIQB release)
+- [Quantum Technology Innovation Hubs (QIH), RIKEN — Japanese topics archive](https://qih.riken.jp/archive.html) | [English topics archive](https://qih.riken.jp/en/archive.html) (November 9, 2026; the Japanese archive links to the QIQB release; the English archive listing was confirmed in a public search index on December 15, but direct retrieval remains unavailable. Grouped as one institutional entry.)
 - [SIP3 Quantum, National Institutes for Quantum Science and Technology (QST)](https://www.qst.go.jp/site/sip3/)
 - [Japan Science and Technology Agency (JST) — Q-LEAP, Quantum Information Processing Technology press announcements](https://www.jst.go.jp/stpp/q-leap/joho/press.html) (November 9, 2026)
 
@@ -166,7 +166,7 @@ Five print-edition placements have been documented. On December 14, 2026, the EL
 
 {{< coverage-list title="Documented print-edition placements" >}}
 
-- **Sankei Shimbun — December 10, 2026, morning edition, p. 20** — “量子計算機とスパコン連携　阪大、強み生かし研究加速”. ELNET AC No. 2026121001906; three-column headline, article area 178.06 cm². Matched the name search and the indexed terms noted above. Print placement verified; regional edition, agency attribution and exact comment wording remain unverified. No corresponding publisher article URL has been confirmed.
+- **Sankei Shimbun — December 10, 2026, morning edition, p. 20** — “量子計算機とスパコン連携　阪大、強み生かし研究加速”. ELNET AC No. 2026121001906; three-column headline, article area 178.06 cm². Matched the name search and the indexed terms noted above. ELNET records the print placement; regional edition, agency attribution and exact comment wording remain unverified. A physical copy of the December 10 morning edition examined on December 14 had a full-page advertisement on p. 20 and a Hokusetsu regional page on p. 21; the article was not located in that copy. The edition represented by the ELNET record therefore remains to be established. No corresponding publisher article URL has been confirmed.
 - [Chubu Keizai Shimbun — December 10, 2026, morning edition, p. 15 (Society)](https://chukei-online.com/article/OK0002612100f0105) — “量子計算機とスパコン連携／阪大、強み生かし研究加速”. ELNET AC No. 2026121002422; three-column headline, article area 115.99 cm². Matched the name search and the indexed terms noted above. Print placement verified; agency attribution and exact comment wording remain unverified. The linked publisher's web article requires subscription for the full text.
 - [Kobe Shimbun — December 10, 2026, morning edition, p. 23 (Third Society page)](https://www.kobe-np.co.jp/news/zenkoku/compact/202612/0021118866.shtml) — “量子コンピューターとスパコン　阪大、連携し研究加速へ”. ELNET AC No. 2026121108662; three-column headline; article image unavailable from ELNET. Matched the name search and the indexed terms noted above. A newspaper clipping supplied to the group on December 10 shows the extended article including Hiroshi Ueda's comment on standardizing quantum–HPC integration, with two color photographs of OCTOPUS and the quantum computer. ELNET confirms the issue date, morning edition and page; regional edition remains unspecified. The linked web article is the shorter version, not a print facsimile.
 - [Shikoku Shimbun — December 10, 2026, morning edition, p. 12 (Society)](https://www.shikoku-np.co.jp/dg/article.aspx?id=K2026121000000003400) — “量子計算機×スパコン　併用で研究開発加速　阪大が取り組み開始”; [publisher's dated page index](https://www.shikoku-np.co.jp/dg/list.aspx?dt=20261210&m=3). ELNET AC No. 20261214N2726; two-column headline, article area 114.03 cm². Print placement confirmed by both the publisher and ELNET; full article and comment status remain unverified.
@@ -256,4 +256,4 @@ Kyodo News article variants have now been verified directly in the two publicly 
 
 {{< /coverage-list >}}
 
-Web coverage checked through approximately 20:00 on December 13, 2026 (JST); print-edition bibliographic records additionally checked in ELNET on December 14, 2026. Except for the separately tracked Kyodo News coverage, near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
+Web coverage checked through approximately 23:00 on December 15, 2026 (JST); print-edition bibliographic records additionally checked in ELNET on December 14, 2026. Except for the separately tracked Kyodo News coverage, near-identical syndication and mirror pages are generally not listed individually here; selected language editions may be included when useful.
