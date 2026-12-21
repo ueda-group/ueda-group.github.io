@@ -13,14 +13,15 @@ sections:
       title: Joining or Visiting the Group
 
       text: |-
-        **Please contact the QIQB Planning Office first.**
+        **All initial inquiries about joining or visiting the Ueda Group must
+        be submitted through the official QIQB Inquiry Form.**
 
-        Prospective students, interns, visiting researchers, and researchers
-        interested in joining the Ueda Group, including prospective postdoctoral
-        researchers, should submit their initial inquiry through the official
-        QIQB inquiry form rather than contacting group members directly.
+        This applies to research internships, student placements, research visits,
+        joint supervision, and prospective research or postdoctoral positions.
+        Please contact the QIQB Planning Office using the form below.
 
-        We are unable to respond directly to inquiries concerning individual cases. If you have any questions, please submit your inquiry using the link below.
+        **Individual inquiries sent directly to group members regarding these
+        opportunities may not receive a response.**
 
         [**QIQB Inquiry Form**](https://forms.cloud.microsoft/pages/responsepage.aspx?id=4I7Qo5BbM0-dFJYCO7eKYte6tV6N3VNGjFocr5igeYhUNjFKODlGNzRQN01TS09JMDg5NVdKQUI0VyQlQCN0PWcu&route=shorturl)
 
@@ -28,12 +29,12 @@ sections:
         affiliation, academic or research background, research interests,
         purpose of the visit or application, and proposed dates, if applicable.
 
-        Hosting and supervision capacity are limited. Each request is considered
-        based on research fit, availability, funding where applicable, and the
-        relevant university procedures. Submission of an inquiry does not
-        guarantee acceptance.
+        Hosting and supervision capacity are limited. Inquiries submitted
+        through the official form are considered individually based on research
+        fit, availability, funding where applicable, and the relevant university
+        procedures. Submission of an inquiry does not guarantee acceptance.
 
-        Please avoid sending duplicate inquiries directly to group members.
+        Please do not send duplicate inquiries directly to group members.
         For advertised positions, follow the application instructions in the
         relevant job announcement.
 

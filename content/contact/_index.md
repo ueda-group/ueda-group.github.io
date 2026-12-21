@@ -16,24 +16,28 @@ sections:
 
         ### Joining or Visiting the Group
 
-        For inquiries about student placements, internships, research visits,
-        joint supervision, or prospective research and postdoctoral positions,
-        **please contact the QIQB Planning Office first** using the official
-        inquiry form.
+        **All initial inquiries about joining or visiting the Ueda Group must
+        be submitted through the official QIQB Inquiry Form.**
 
-        We are unable to respond directly to inquiries concerning individual cases. If you have any questions, please submit your inquiry using the link below.
+        This applies to research internships, student placements, research visits,
+        joint supervision, and prospective research or postdoctoral positions.
+        Please contact the QIQB Planning Office using the form below.
+
+        **Individual inquiries sent directly to group members regarding these
+        opportunities may not receive a response.**
 
         [**QIQB Inquiry Form**](https://forms.cloud.microsoft/pages/responsepage.aspx?id=4I7Qo5BbM0-dFJYCO7eKYte6tV6N3VNGjFocr5igeYhUNjFKODlGNzRQN01TS09JMDg5NVdKQUI0VyQlQCN0PWcu&route=shorturl)
 
         Please specify the Ueda Group in your inquiry. See [Join Us](/join-us/)
-        for further details. For initial hosting inquiries, please use the form
-        rather than emailing group members directly. For advertised positions,
-        follow the application instructions in the relevant job announcement.
+        for further details. Please do not send duplicate inquiries directly to
+        group members. For advertised positions, follow the application
+        instructions in the relevant job announcement.
 
         ### Research and Academic Correspondence
 
-        For collaborative research, scientific correspondence, seminars,
-        and invited talks, please use the contact information below.
+        The contact information below is for collaborative research, scientific
+        correspondence, seminars, and invited talks. Please use the QIQB Inquiry
+        Form for initial inquiries about joining or visiting the group.
 
         **Hiroshi Ueda**  
         Center for Quantum Information and Quantum Biology (QIQB)  
